@@ -1,0 +1,365 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.54791,
+     23.30265
+    ]
+   },
+   "properties": {
+    "lon": 106.54791,
+    "lat": 23.30265,
+    "elev": 864,
+    "slope": 13.1,
+    "aspect": 179,
+    "T1": 10.6,
+    "T7": 24.6,
+    "relief": 113,
+    "barrier": 371,
+    "town": "德保",
+    "town_km": 7.8,
+    "score": 0.946
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.61465,
+     23.29141
+    ]
+   },
+   "properties": {
+    "lon": 106.61465,
+    "lat": 23.29141,
+    "elev": 838,
+    "slope": 13.0,
+    "aspect": 182,
+    "T1": 10.6,
+    "T7": 24.8,
+    "relief": 127,
+    "barrier": 302,
+    "town": "德保",
+    "town_km": 4.6,
+    "score": 0.945
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.50726,
+     23.31334
+    ]
+   },
+   "properties": {
+    "lon": 106.50726,
+    "lat": 23.31334,
+    "elev": 847,
+    "slope": 7.9,
+    "aspect": 171,
+    "T1": 10.5,
+    "T7": 24.6,
+    "relief": 104,
+    "barrier": 304,
+    "town": "德保",
+    "town_km": 11.4,
+    "score": 0.944
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.52213,
+     23.35682
+    ]
+   },
+   "properties": {
+    "lon": 106.52213,
+    "lat": 23.35682,
+    "elev": 805,
+    "slope": 12.3,
+    "aspect": 183,
+    "T1": 10.6,
+    "T7": 24.9,
+    "relief": 171,
+    "barrier": 286,
+    "town": "德保",
+    "town_km": 10.0,
+    "score": 0.941
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.56071,
+     23.26785
+    ]
+   },
+   "properties": {
+    "lon": 106.56071,
+    "lat": 23.26785,
+    "elev": 880,
+    "slope": 12.9,
+    "aspect": 185,
+    "T1": 10.5,
+    "T7": 24.5,
+    "relief": 128,
+    "barrier": 278,
+    "town": "德保",
+    "town_km": 9.2,
+    "score": 0.94
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.65361,
+     23.47631
+    ]
+   },
+   "properties": {
+    "lon": 106.65361,
+    "lat": 23.47631,
+    "elev": 868,
+    "slope": 14.1,
+    "aspect": 191,
+    "T1": 10.5,
+    "T7": 24.6,
+    "relief": 106,
+    "barrier": 330,
+    "town": "坡洪镇",
+    "town_km": 9.9,
+    "score": 0.94
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.81006,
+     23.40577
+    ]
+   },
+   "properties": {
+    "lon": 106.81006,
+    "lat": 23.40577,
+    "elev": 813,
+    "slope": 6.6,
+    "aspect": 174,
+    "T1": 10.6,
+    "T7": 24.8,
+    "relief": 153,
+    "barrier": 275,
+    "town": "坡洪镇",
+    "town_km": 10.6,
+    "score": 0.938
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.69109,
+     23.49054
+    ]
+   },
+   "properties": {
+    "lon": 106.69109,
+    "lat": 23.49054,
+    "elev": 888,
+    "slope": 9.2,
+    "aspect": 184,
+    "T1": 10.4,
+    "T7": 24.5,
+    "relief": 88,
+    "barrier": 379,
+    "town": "坡洪镇",
+    "town_km": 6.1,
+    "score": 0.937
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.66443,
+     23.54284
+    ]
+   },
+   "properties": {
+    "lon": 106.66443,
+    "lat": 23.54284,
+    "elev": 830,
+    "slope": 5.0,
+    "aspect": 180,
+    "T1": 10.5,
+    "T7": 24.7,
+    "relief": 162,
+    "barrier": 278,
+    "town": "坡洪镇",
+    "town_km": 10.9,
+    "score": 0.937
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.69294,
+     23.31253
+    ]
+   },
+   "properties": {
+    "lon": 106.69294,
+    "lat": 23.31253,
+    "elev": 813,
+    "slope": 3.9,
+    "aspect": 187,
+    "T1": 10.7,
+    "T7": 24.9,
+    "relief": 89,
+    "barrier": 269,
+    "town": "德保",
+    "town_km": 8.1,
+    "score": 0.936
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.72934,
+     23.47332
+    ]
+   },
+   "properties": {
+    "lon": 106.72934,
+    "lat": 23.47332,
+    "elev": 815,
+    "slope": 11.3,
+    "aspect": 178,
+    "T1": 10.6,
+    "T7": 24.8,
+    "relief": 105,
+    "barrier": 264,
+    "town": "坡洪镇",
+    "town_km": 2.4,
+    "score": 0.936
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.72978,
+     23.57409
+    ]
+   },
+   "properties": {
+    "lon": 106.72978,
+    "lat": 23.57409,
+    "elev": 809,
+    "slope": 14.2,
+    "aspect": 182,
+    "T1": 10.5,
+    "T7": 24.9,
+    "relief": 143,
+    "barrier": 282,
+    "town": "坡洪镇",
+    "town_km": 10.3,
+    "score": 0.935
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.7673,
+     23.50107
+    ]
+   },
+   "properties": {
+    "lon": 106.7673,
+    "lat": 23.50107,
+    "elev": 812,
+    "slope": 6.1,
+    "aspect": 186,
+    "T1": 10.5,
+    "T7": 24.9,
+    "relief": 61,
+    "barrier": 269,
+    "town": "坡洪镇",
+    "town_km": 2.6,
+    "score": 0.934
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.42303,
+     23.03263
+    ]
+   },
+   "properties": {
+    "lon": 106.42303,
+    "lat": 23.03263,
+    "elev": 746,
+    "slope": 4.1,
+    "aspect": 177,
+    "T1": 10.5,
+    "T7": 24.6,
+    "relief": 60,
+    "barrier": 251,
+    "town": "靖西",
+    "town_km": 11.2,
+    "score": 0.933
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.4798,
+     23.08385
+    ]
+   },
+   "properties": {
+    "lon": 106.4798,
+    "lat": 23.08385,
+    "elev": 762,
+    "slope": 11.9,
+    "aspect": 173,
+    "T1": 10.5,
+    "T7": 24.5,
+    "relief": 77,
+    "barrier": 238,
+    "town": "靖西",
+    "town_km": 8.5,
+    "score": 0.93
+   }
+  }
+ ]
+}
