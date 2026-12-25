@@ -1,0 +1,42 @@
+# 凭证与密钥（天地图 Key 等，切勿提交）
+.env
+.env.*
+*.key
+secrets.json
+
+# 大体积栅格与遥感数据（DEM、影像、派生栅格）
+*.tif
+*.tiff
+*.img
+*.dem
+*.hgt
+*.asc
+*.vrt
+*.ovr
+*.aux.xml
+*.bil
+*.bip
+*.bsq
+
+# 瓦片缓存与打包数据
+tiles/
+*_tiles/
+*.mbtiles
+*.zip
+*.rar
+*.7z
+*.gz
+
+# QGIS / GIS 临时文件
+*.qgz~
+*.qgs~
+.qgis/
+*.qgd
+
+# Python 与系统临时文件
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
