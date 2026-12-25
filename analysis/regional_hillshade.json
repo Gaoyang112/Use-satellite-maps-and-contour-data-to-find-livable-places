@@ -1,0 +1,9 @@
+{
+ "lon0": 103.0,
+ "lat0": 22.9,
+ "lon1": 114.5,
+ "lat1": 30.5,
+ "width": 2134,
+ "height": 1580,
+ "source": "ASTER GDEM V3 30m resampled"
+}

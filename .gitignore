@@ -17,6 +17,8 @@ secrets.json
 *.bil
 *.bip
 *.bsq
+*.npy
+*.npz
 
 # 瓦片缓存与打包数据
 tiles/

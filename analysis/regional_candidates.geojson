@@ -1,0 +1,1125 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.8825,
+     23.0325
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 105.8825,
+    "lat": 23.0325,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 665,
+    "slope": 5.0,
+    "aspect": 172,
+    "T1": 10.4,
+    "T7": 24.5,
+    "relief": 254,
+    "barrier": 339,
+    "town": "那坡",
+    "town_km": 12.0,
+    "score": 0.948,
+    "rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.9125,
+     23.08417
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 105.9125,
+    "lat": 23.08417,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 747,
+    "slope": 10.2,
+    "aspect": 177,
+    "T1": 10.3,
+    "T7": 24.4,
+    "relief": 281,
+    "barrier": 480,
+    "town": "那坡",
+    "town_km": 9.7,
+    "score": 0.946,
+    "rank": 2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.57417,
+     23.23917
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 106.57417,
+    "lat": 23.23917,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 913,
+    "slope": 4.8,
+    "aspect": 170,
+    "T1": 10.2,
+    "T7": 24.2,
+    "relief": 294,
+    "barrier": 288,
+    "town": "德保",
+    "town_km": 11.0,
+    "score": 0.946,
+    "rank": 3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.5175,
+     23.26583
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 106.5175,
+    "lat": 23.26583,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 929,
+    "slope": 4.1,
+    "aspect": 154,
+    "T1": 10.2,
+    "T7": 24.3,
+    "relief": 149,
+    "barrier": 302,
+    "town": "德保",
+    "town_km": 12.5,
+    "score": 0.943,
+    "rank": 4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.34583,
+     23.3675
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 106.34583,
+    "lat": 23.3675,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 892,
+    "slope": 7.5,
+    "aspect": 173,
+    "T1": 10.1,
+    "T7": 24.4,
+    "relief": 201,
+    "barrier": 274,
+    "town": "渠洋镇",
+    "town_km": 10.7,
+    "score": 0.941,
+    "rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.65417,
+     23.44917
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 106.65417,
+    "lat": 23.44917,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 859,
+    "slope": 6.5,
+    "aspect": 181,
+    "T1": 10.1,
+    "T7": 24.6,
+    "relief": 218,
+    "barrier": 341,
+    "town": "坡洪镇",
+    "town_km": 10.2,
+    "score": 0.939,
+    "rank": 6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.81583,
+     23.19417
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 105.81583,
+    "lat": 23.19417,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 734,
+    "slope": 7.8,
+    "aspect": 191,
+    "T1": 10.0,
+    "T7": 24.1,
+    "relief": 321,
+    "barrier": 486,
+    "town": "那坡",
+    "town_km": 7.2,
+    "score": 0.938,
+    "rank": 7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.9175,
+     23.12917
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 105.9175,
+    "lat": 23.12917,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 705,
+    "slope": 8.2,
+    "aspect": 183,
+    "T1": 10.2,
+    "T7": 24.3,
+    "relief": 367,
+    "barrier": 326,
+    "town": "那坡",
+    "town_km": 8.8,
+    "score": 0.937,
+    "rank": 8
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.93083,
+     23.18583
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 105.93083,
+    "lat": 23.18583,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 798,
+    "slope": 8.1,
+    "aspect": 185,
+    "T1": 10.0,
+    "T7": 24.1,
+    "relief": 356,
+    "barrier": 502,
+    "town": "那坡",
+    "town_km": 11.8,
+    "score": 0.936,
+    "rank": 9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     104.7325,
+     23.06917
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 104.7325,
+    "lat": 23.06917,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 1061,
+    "slope": 5.0,
+    "aspect": 186,
+    "T1": 9.7,
+    "T7": 23.5,
+    "relief": 235,
+    "barrier": 972,
+    "town": "麻栗坡",
+    "town_km": 6.5,
+    "score": 0.936,
+    "rank": 10
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.84417,
+     23.15417
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 105.84417,
+    "lat": 23.15417,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 767,
+    "slope": 13.6,
+    "aspect": 233,
+    "T1": 10.0,
+    "T7": 24.1,
+    "relief": 300,
+    "barrier": 368,
+    "town": "那坡",
+    "town_km": 3.0,
+    "score": 0.933,
+    "rank": 11
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.86083,
+     23.22583
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 105.86083,
+    "lat": 23.22583,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 712,
+    "slope": 8.6,
+    "aspect": 187,
+    "T1": 10.1,
+    "T7": 24.4,
+    "relief": 355,
+    "barrier": 399,
+    "town": "那坡",
+    "town_km": 11.0,
+    "score": 0.933,
+    "rank": 12
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.5125,
+     23.31917
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 106.5125,
+    "lat": 23.31917,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 827,
+    "slope": 4.7,
+    "aspect": 184,
+    "T1": 10.4,
+    "T7": 24.8,
+    "relief": 218,
+    "barrier": 261,
+    "town": "德保",
+    "town_km": 10.8,
+    "score": 0.93,
+    "rank": 13
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.7125,
+     23.46083
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 106.7125,
+    "lat": 23.46083,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 882,
+    "slope": 11.4,
+    "aspect": 179,
+    "T1": 10.1,
+    "T7": 24.6,
+    "relief": 332,
+    "barrier": 314,
+    "town": "坡洪镇",
+    "town_km": 4.3,
+    "score": 0.928,
+    "rank": 14
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.8725,
+     23.09917
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 105.8725,
+    "lat": 23.09917,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 601,
+    "slope": 8.1,
+    "aspect": 209,
+    "T1": 10.5,
+    "T7": 24.7,
+    "relief": 311,
+    "barrier": 341,
+    "town": "那坡",
+    "town_km": 5.5,
+    "score": 0.928,
+    "rank": 15
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.46917,
+     23.04417
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 106.46917,
+    "lat": 23.04417,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 742,
+    "slope": 8.6,
+    "aspect": 185,
+    "T1": 10.7,
+    "T7": 24.7,
+    "relief": 185,
+    "barrier": 240,
+    "town": "靖西",
+    "town_km": 10.7,
+    "score": 0.927,
+    "rank": 16
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.87917,
+     23.17917
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 105.87917,
+    "lat": 23.17917,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 727,
+    "slope": 12.8,
+    "aspect": 148,
+    "T1": 10.2,
+    "T7": 24.4,
+    "relief": 371,
+    "barrier": 290,
+    "town": "那坡",
+    "town_km": 7.3,
+    "score": 0.927,
+    "rank": 17
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.90417,
+     23.21583
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 105.90417,
+    "lat": 23.21583,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 665,
+    "slope": 12.8,
+    "aspect": 143,
+    "T1": 10.3,
+    "T7": 24.6,
+    "relief": 331,
+    "barrier": 576,
+    "town": "那坡",
+    "town_km": 12.0,
+    "score": 0.926,
+    "rank": 18
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.3075,
+     23.37917
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 106.3075,
+    "lat": 23.37917,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 911,
+    "slope": 11.9,
+    "aspect": 228,
+    "T1": 10.0,
+    "T7": 24.2,
+    "relief": 172,
+    "barrier": 244,
+    "town": "渠洋镇",
+    "town_km": 11.0,
+    "score": 0.925,
+    "rank": 19
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7825,
+     23.09417
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 105.7825,
+    "lat": 23.09417,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 672,
+    "slope": 13.9,
+    "aspect": 179,
+    "T1": 10.3,
+    "T7": 24.4,
+    "relief": 436,
+    "barrier": 515,
+    "town": "那坡",
+    "town_km": 6.2,
+    "score": 0.925,
+    "rank": 20
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.54917,
+     23.42417
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 106.54917,
+    "lat": 23.42417,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 821,
+    "slope": 5.3,
+    "aspect": 181,
+    "T1": 10.3,
+    "T7": 24.8,
+    "relief": 177,
+    "barrier": 272,
+    "town": "德保",
+    "town_km": 12.6,
+    "score": 0.923,
+    "rank": 21
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.8375,
+     23.05083
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 105.8375,
+    "lat": 23.05083,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 721,
+    "slope": 13.6,
+    "aspect": 165,
+    "T1": 10.3,
+    "T7": 24.4,
+    "relief": 408,
+    "barrier": 270,
+    "town": "那坡",
+    "town_km": 8.8,
+    "score": 0.922,
+    "rank": 22
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     104.7175,
+     23.12917
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 104.7175,
+    "lat": 23.12917,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 1119,
+    "slope": 7.1,
+    "aspect": 189,
+    "T1": 9.5,
+    "T7": 23.2,
+    "relief": 192,
+    "barrier": 327,
+    "town": "麻栗坡",
+    "town_km": 2.0,
+    "score": 0.922,
+    "rank": 23
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.8225,
+     23.1175
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 105.8225,
+    "lat": 23.1175,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 666,
+    "slope": 7.7,
+    "aspect": 192,
+    "T1": 10.4,
+    "T7": 24.7,
+    "relief": 393,
+    "barrier": 553,
+    "town": "那坡",
+    "town_km": 1.6,
+    "score": 0.92,
+    "rank": 24
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.3525,
+     23.3225
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 106.3525,
+    "lat": 23.3225,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 816,
+    "slope": 4.3,
+    "aspect": 176,
+    "T1": 10.1,
+    "T7": 24.4,
+    "relief": 159,
+    "barrier": 213,
+    "town": "渠洋镇",
+    "town_km": 7.0,
+    "score": 0.92,
+    "rank": 25
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     104.5825,
+     23.03417
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 104.5825,
+    "lat": 23.03417,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 972,
+    "slope": 8.0,
+    "aspect": 148,
+    "T1": 10.3,
+    "T7": 24.4,
+    "relief": 450,
+    "barrier": 428,
+    "town": "马关",
+    "town_km": 10.9,
+    "score": 0.919,
+    "rank": 26
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73083,
+     23.1375
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 105.73083,
+    "lat": 23.1375,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 660,
+    "slope": 14.9,
+    "aspect": 181,
+    "T1": 10.4,
+    "T7": 24.6,
+    "relief": 420,
+    "barrier": 697,
+    "town": "那坡",
+    "town_km": 10.0,
+    "score": 0.918,
+    "rank": 27
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.67083,
+     23.25417
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 106.67083,
+    "lat": 23.25417,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 751,
+    "slope": 9.4,
+    "aspect": 181,
+    "T1": 10.6,
+    "T7": 25.0,
+    "relief": 294,
+    "barrier": 269,
+    "town": "德保",
+    "town_km": 9.8,
+    "score": 0.918,
+    "rank": 28
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     104.69083,
+     23.15917
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 104.69083,
+    "lat": 23.15917,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 1184,
+    "slope": 10.8,
+    "aspect": 177,
+    "T1": 9.4,
+    "T7": 23.1,
+    "relief": 193,
+    "barrier": 442,
+    "town": "麻栗坡",
+    "town_km": 4.4,
+    "score": 0.918,
+    "rank": 29
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.62417,
+     23.5275
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 105.62417,
+    "lat": 23.5275,
+    "region": "滇黔桂",
+    "category": "冬暖夏凉兼得",
+    "elev": 907,
+    "slope": 13.0,
+    "aspect": 159,
+    "T1": 9.8,
+    "T7": 24.7,
+    "relief": 265,
+    "barrier": 293,
+    "town": "富宁",
+    "town_km": 11.3,
+    "score": 0.917,
+    "rank": 30
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.84417,
+     26.11583
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 109.84417,
+    "lat": 26.11583,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 758,
+    "slope": 5.0,
+    "aspect": 171,
+    "T1": 3.9,
+    "T7": 24.6,
+    "relief": 232,
+    "barrier": 258,
+    "town": "通道",
+    "town_km": 8.1,
+    "score": 0.656,
+    "rank": 31
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.67917,
+     26.11083
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 109.67917,
+    "lat": 26.11083,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 707,
+    "slope": 13.2,
+    "aspect": 158,
+    "T1": 4.0,
+    "T7": 24.6,
+    "relief": 355,
+    "barrier": 280,
+    "town": "通道",
+    "town_km": 11.5,
+    "score": 0.648,
+    "rank": 32
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.78417,
+     26.5525
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 109.78417,
+    "lat": 26.5525,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 726,
+    "slope": 13.4,
+    "aspect": 175,
+    "T1": 3.6,
+    "T7": 24.6,
+    "relief": 463,
+    "barrier": 280,
+    "town": "靖州",
+    "town_km": 11.2,
+    "score": 0.635,
+    "rank": 33
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.39417,
+     25.15917
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 112.39417,
+    "lat": 25.15917,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 1054,
+    "slope": 9.2,
+    "aspect": 150,
+    "T1": 3.5,
+    "T7": 24.9,
+    "relief": 325,
+    "barrier": 435,
+    "town": "嘉禾",
+    "town_km": 12.3,
+    "score": 0.633,
+    "rank": 34
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.80417,
+     25.17083
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 111.80417,
+    "lat": 25.17083,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 1092,
+    "slope": 6.7,
+    "aspect": 278,
+    "T1": 3.5,
+    "T7": 24.6,
+    "relief": 399,
+    "barrier": 432,
+    "town": "江华",
+    "town_km": 9.5,
+    "score": 0.625,
+    "rank": 35
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.2275,
+     26.26417
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 110.2275,
+    "lat": 26.26417,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 760,
+    "slope": 10.9,
+    "aspect": 159,
+    "T1": 3.6,
+    "T7": 25.0,
+    "relief": 302,
+    "barrier": 277,
+    "town": "城步",
+    "town_km": 12.8,
+    "score": 0.624,
+    "rank": 36
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.20083,
+     26.35417
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 110.20083,
+    "lat": 26.35417,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 817,
+    "slope": 4.8,
+    "aspect": 188,
+    "T1": 3.5,
+    "T7": 24.9,
+    "relief": 499,
+    "barrier": 786,
+    "town": "城步",
+    "town_km": 8.1,
+    "score": 0.618,
+    "rank": 37
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.3825,
+     26.3975
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 110.3825,
+    "lat": 26.3975,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 777,
+    "slope": 10.1,
+    "aspect": 153,
+    "T1": 3.5,
+    "T7": 25.1,
+    "relief": 341,
+    "barrier": 306,
+    "town": "城步",
+    "town_km": 10.7,
+    "score": 0.617,
+    "rank": 38
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.8325,
+     26.04917
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 109.8325,
+    "lat": 26.04917,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 766,
+    "slope": 9.6,
+    "aspect": 180,
+    "T1": 3.9,
+    "T7": 24.7,
+    "relief": 399,
+    "barrier": 278,
+    "town": "通道",
+    "town_km": 13.3,
+    "score": 0.617,
+    "rank": 39
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.3675,
+     26.3375
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 110.3675,
+    "lat": 26.3375,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 748,
+    "slope": 13.4,
+    "aspect": 210,
+    "T1": 3.5,
+    "T7": 25.1,
+    "relief": 392,
+    "barrier": 523,
+    "town": "城步",
+    "town_km": 9.5,
+    "score": 0.61,
+    "rank": 40
+   }
+  }
+ ]
+}
