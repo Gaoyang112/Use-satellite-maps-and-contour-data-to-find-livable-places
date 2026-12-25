@@ -46,7 +46,24 @@ STATIONS = [
     ('张家界',110.48,29.12,5.1,28.0,'公开气候资料'),
     ('桑植',110.17,29.40,5.35,27.65,'月均最高/最低推算'),
     ('宁远',111.93,25.46,6.9,29.1,'永州市政府PDF'),
+    # --- 湘西北 / 常德 / 岳阳 / 长株潭 (public station normals) ---
+    ('石门',111.38,29.58,4.9,27.9,'石门县气象灾害防御规划'),
+    ('桃源',111.49,28.90,4.5,28.5,'桃源县水利划界方案'),
+    ('慈利',111.14,29.47,4.8,28.8,'慈利县环评报告(递减0.57C/100m)'),
+    ('沅陵',110.39,28.45,4.7,27.8,'沅陵县气象局'),
+    ('汉寿',111.97,28.99,4.6,29.0,'汉寿县政府(年均17.5C,年较差24C)'),
+    ('长沙',112.94,28.23,4.7,29.4,'长沙市环评/气象资料'),
+    ('宁乡',112.56,28.28,4.5,28.9,'宁乡市政府自然地理'),
+    ('平江',113.58,28.70,4.9,28.6,'平江县政府'),
+    ('岳阳',113.13,29.36,4.5,29.1,'岳阳市政府2026月均表'),
+    ('华容',112.57,29.53,4.3,29.6,'岳阳市政府2026月均表'),
+    ('湘阴',112.88,28.68,4.5,29.1,'岳阳市政府2026月均表'),
+    ('临湘',113.45,29.47,3.9,28.9,'岳阳市政府2026月均表'),
+    ('汨罗',113.08,28.81,4.4,28.9,'岳阳市政府2026月均表'),
+    ('南岳高山站',112.6946,27.2940,0.4,21.4,'中国天气网/南岳高山站1265m'),
 ]
+# station elevation overrides where the 6-arcsec grid differs from the real station
+ELEV_OVERRIDE = {'南岳高山站': 1265.0}
 
 # County seats / large towns with hospitals and markets (approximate 0.01 deg)
 TOWNS = [
@@ -88,6 +105,15 @@ TOWNS = [
     ('桂东',113.89,25.89),('永州',111.60,26.42),('祁阳',111.84,26.56),('东安',111.27,26.39),
     ('双牌',111.74,26.11),('道县',111.60,25.53),('江永',111.34,25.27),('江华',111.75,25.10),
     ('宁远',111.93,25.46),('新田',112.21,25.95),('蓝山',112.18,25.38),
+    # 湘西北/鄂西南县城与大镇
+    ('壶瓶山镇',110.7837,29.9351),('东山峰管理区',110.6954,29.9202),
+    ('津市',111.88,29.65),('安乡',112.18,29.42),('汉寿',111.97,28.99),
+    ('五峰渔洋关',110.84,30.27),('松滋新江口',111.77,30.18),('公安',112.23,30.06),
+    ('鹤峰',110.03,29.90),
+    # 长株潭及湘阴/汨罗/望城
+    ('望城',112.88,28.67),('长沙县星沙',113.08,28.25),('汨罗',113.08,28.81),
+    ('韶山',112.53,27.92),('南岳',112.72,27.30),('渌口',113.15,27.72),
+    ('加义镇',113.8456,28.6517),('大围山镇',114.0146,28.4542),
 ]
 
 
@@ -159,7 +185,9 @@ def main():
     # climate model per cluster: fixed physical lapse rates + latitude term + IDW residuals
     st_by_cl = {1: [], 2: []}
     for name, lon, lat, t1, t7, src in STATIONS:
-        h = sample_elev(lon, lat)
+        h = ELEV_OVERRIDE.get(name)
+        if h is None:
+            h = sample_elev(lon, lat)
         cl = 1 if lon < 108.3 else 2
         if np.isnan(h):
             print('station outside DEM', name, lon, lat)
@@ -177,8 +205,11 @@ def main():
         href = 500.0 if cl == 1 else 250.0
         # Hunan stations are all low-elevation; fix physical lapse rates to avoid
         # an under-fit lapse from collinearity, and fit intercept + latitude only.
-        lapse1 = -0.30 if cl == 1 else -0.40
-        lapse7 = -0.50 if cl == 1 else -0.55
+        # Hunan lapse calibrated against Nanyue high-mountain station (1265 m)
+        # vs Hengyang lowland: T1 -0.36/100m, T7 -0.70/100m; use slightly
+        # conservative values so ridges are not over-cooled.
+        lapse1 = -0.30 if cl == 1 else -0.38
+        lapse7 = -0.50 if cl == 1 else -0.62
         if cl == 1:
             X = np.array([[1.0, s[2] - lat0, (s[5] - href) / 100.0] for s in sts])
         else:
@@ -253,12 +284,12 @@ def main():
                     barrier=int(round(float(north_barrier[iy, ix]))),
                     town=tname, town_km=round(td / 1000, 1), score=round(sc, 3))
 
-    def extract(work, count, radius_px, area=''):
+    def extract(work, count, radius_px, area='', min_score=0.35):
         out = []
         for _ in range(count):
             iy, ix = np.unravel_index(np.argmax(work), work.shape)
             sc = float(work[iy, ix])
-            if sc < 0.35:
+            if sc < min_score:
                 break
             out.append(make_rec(iy, ix, sc, area))
             cv2.circle(work, (ix, iy), radius_px, 0, -1)
@@ -311,6 +342,99 @@ def main():
     for c in area_best:
         print('%-16s %.4f,%.4f elev=%4d T1=%4.1f T7=%4.1f %s %4.1fkm score=%.3f' % (
             c['area'], c['lon'], c['lat'], c['elev'], c['T1'], c['T7'], c['town'], c['town_km'], c['score']))
+
+    # ===== 两个 150 km 圆域专项筛查（石门县城、长沙岳麓区） =====
+    CIRCLES = [
+        ('石门县城150km', 111.38, 29.58, 'shimen_150km'),
+        ('长沙岳麓区150km', 112.93, 28.23, 'yuelu_150km'),
+    ]
+    fig, axes = plt.subplots(2, 2, figsize=(15, 12), dpi=120)
+    for row, (cname, clon, clat, slug) in enumerate(CIRCLES):
+        dist = np.hypot((lon_g - clon) * 111320.0 * math.cos(math.radians(clat)),
+                        (lat_g - clat) * 110570.0)
+        inside = dist <= 150000
+        base = valid & inside
+        n_strict = int((base & (t1 >= 8.0) & (t7 <= 25.5)).sum())
+        n_mild = int((base & (t1 >= 6.0) & (t7 <= 26.0)).sum())
+        n_cool = int((base & (t7 <= 25.5)).sum())
+        elig = base & (town_dist <= 18000) & (slope <= 18) & (t1 >= 2.5) & (t7 <= 27.0)
+        cs = extract(np.where(elig, score, 0).copy(), 20, 22, cname, min_score=0.20)
+        # Hunan-local compromise: winter and summer weighted equally within the
+        # local 2.5-5.5C / 24-29C range, so mid-slope "half-cool" sites surface.
+        s_warm_hn = smoothstep(2.2, 5.2, t1)
+        s_cool_hn = 1.0 - smoothstep(24.5, 29.0, t7)
+        score_hn = (0.30 * s_warm_hn + 0.30 * s_cool_hn + 0.14 * s_slope + 0.08 * s_sunny
+                    + 0.08 * s_shield + 0.06 * s_valley + 0.04 * s_relief) * (0.25 + 0.75 * s_access)
+        score_hn = np.where(valid, score_hn, 0)
+        elig_c = base & (town_dist <= 18000) & (slope <= 15) & (t1 >= 3.0) & (t7 <= 27.5)
+        comp = extract(np.where(elig_c, score_hn, 0).copy(), 10, 26, cname, min_score=0.20)
+        for i, c in enumerate(comp, 1):
+            c['rank'] = i
+            c['circle'] = cname
+            c['category'] = '折中最佳'
+        with open(os.path.join(OUT, slug + '_compromise.csv'), 'w', encoding='utf-8-sig') as f:
+            f.write('rank,circle,category,lon,lat,elev_m,slope_deg,aspect_deg,T1_C,T7_C,relief_m,north_barrier_m,nearest_town,town_straight_km,score\n')
+            for c in comp:
+                f.write('%d,%s,%s,%.5f,%.5f,%d,%.1f,%d,%.1f,%.1f,%d,%d,%s,%.1f,%.3f\n' % (
+                    c['rank'], c['circle'], c['category'], c['lon'], c['lat'], c['elev'], c['slope'],
+                    c['aspect'], c['T1'], c['T7'], c['relief'], c['barrier'], c['town'], c['town_km'], c['score']))
+        for i, c in enumerate(cs, 1):
+            c['rank'] = i
+            c['circle'] = cname
+            if c['T1'] >= 8.0 and c['T7'] <= 25.5:
+                c['category'] = '冬暖夏凉兼得'
+            elif c['T7'] <= 25.5:
+                c['category'] = '夏凉优先'
+            elif c['T1'] >= 5.5 and c['T7'] <= 26.2:
+                c['category'] = '折中最佳'
+            else:
+                c['category'] = '冬暖优先'
+        with open(os.path.join(OUT, slug + '_candidates.csv'), 'w', encoding='utf-8-sig') as f:
+            f.write('rank,circle,category,lon,lat,elev_m,slope_deg,aspect_deg,T1_C,T7_C,relief_m,north_barrier_m,nearest_town,town_straight_km,score\n')
+            for c in cs:
+                f.write('%d,%s,%s,%.5f,%.5f,%d,%.1f,%d,%.1f,%.1f,%d,%d,%s,%.1f,%.3f\n' % (
+                    c['rank'], c['circle'], c['category'], c['lon'], c['lat'], c['elev'], c['slope'],
+                    c['aspect'], c['T1'], c['T7'], c['relief'], c['barrier'], c['town'], c['town_km'], c['score']))
+        with open(os.path.join(OUT, slug + '_candidates.geojson'), 'w', encoding='utf-8') as f:
+            json.dump({'type': 'FeatureCollection', 'features': [
+                {'type': 'Feature', 'geometry': {'type': 'Point', 'coordinates': [c['lon'], c['lat']]},
+                 'properties': c} for c in cs]}, f, ensure_ascii=False, indent=1)
+        print('--- %s: valid=%d strict_mild=%d mild=%d cool_summer=%d eligible=%d -> %d candidates' % (
+            cname, int(base.sum()), n_strict, n_mild, n_cool, int(elig.sum()), len(cs)))
+        print('  >> 折中 Top5:')
+        for c in comp[:5]:
+            print('  %2d %-7s %.4f,%.4f elev=%4d T1=%4.1f T7=%4.1f %s %4.1fkm score=%.3f' % (
+                c['rank'], c['category'], c['lon'], c['lat'], c['elev'], c['T1'], c['T7'],
+                c['town'], c['town_km'], c['score']))
+        ext = [clon - 1.7, clon + 1.7, clat - 1.5, clat + 1.5]
+        for col, field, title, vmin, vmax, cmap in [
+            (0, score, cname + ' 综合适宜性', 0, 0.8, 'YlGnBu'),
+            (1, t7, cname + ' 估算7月均温 (°C)', 21, 30, 'RdYlBu_r')]:
+            ax = axes[row, col]
+            v = np.where(base, field, np.nan)[::3, ::3]
+            im = ax.imshow(v, extent=[LON0, LON0 + NX * STEP, LAT_TOP - NY * STEP, LAT_TOP],
+                           cmap=cmap, vmin=vmin, vmax=vmax)
+            ax.set_xlim(ext[0], ext[1]); ax.set_ylim(ext[2], ext[3])
+            ax.contour(np.where(valid, elev, np.nan)[::3, ::3], levels=[500, 1000, 1500],
+                       extent=[LON0, LON0 + NX * STEP, LAT_TOP - NY * STEP, LAT_TOP],
+                       colors='k', linewidths=0.35, alpha=0.45)
+            for tname, tlon, tlat in TOWNS:
+                if ext[0] <= tlon <= ext[1] and ext[2] <= tlat <= ext[3]:
+                    ax.plot(tlon, tlat, 'ks', ms=2.5)
+                    ax.text(tlon, tlat, ' ' + tname, color='#222', fontsize=6)
+            for j, c in enumerate(comp[:8], 1):
+                ax.plot(c['lon'], c['lat'], 'o', ms=7, mfc='#f59e0b', mec='#78350f', mew=0.8, zorder=5)
+                ax.text(c['lon'], c['lat'], ' C%d' % j, color='#92400e', fontsize=7, fontweight='bold')
+            for i, c in enumerate(cs[:10], 1):
+                ax.plot(c['lon'], c['lat'], 'r*', ms=9, mec='white', mew=0.6, zorder=6)
+                ax.text(c['lon'], c['lat'], ' %d' % i, color='#b91c1c', fontsize=8, fontweight='bold')
+            ax.plot(clon, clat, 'w^', ms=9, mec='#2563eb', mew=1.2, zorder=7)
+            ax.set_title(title, fontsize=11)
+            plt.colorbar(im, ax=ax, shrink=0.82)
+    fig.suptitle('红色★=夏凉优先Top10   橙色●=折中最佳Top8   黑■=县城/集镇   白▲=中心点', fontsize=12)
+    plt.tight_layout(rect=[0, 0, 1, 0.965])
+    plt.savefig(os.path.join(OUT, 'hunan_two_circles.png'))
+    print('saved hunan_two_circles.png')
 
     print('candidates', len(cand))
     for i, c in enumerate(cand, 1):

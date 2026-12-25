@@ -1,0 +1,585 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.47417,
+     29.0175
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.47417,
+    "lat": 29.0175,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 827,
+    "slope": 15.0,
+    "aspect": 170,
+    "T1": 2.8,
+    "T7": 24.4,
+    "relief": 308,
+    "barrier": 647,
+    "town": "张家界",
+    "town_km": 11.3,
+    "score": 0.661,
+    "rank": 1,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.52417,
+     29.02417
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.52417,
+    "lat": 29.02417,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 743,
+    "slope": 5.5,
+    "aspect": 203,
+    "T1": 2.9,
+    "T7": 24.6,
+    "relief": 246,
+    "barrier": 285,
+    "town": "张家界",
+    "town_km": 11.5,
+    "score": 0.659,
+    "rank": 2,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.6675,
+     29.82083
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.6675,
+    "lat": 29.82083,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 735,
+    "slope": 5.6,
+    "aspect": 183,
+    "T1": 2.5,
+    "T7": 24.8,
+    "relief": 245,
+    "barrier": 404,
+    "town": "东山峰管理区",
+    "town_km": 11.3,
+    "score": 0.653,
+    "rank": 3,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.44583,
+     29.34583
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.44583,
+    "lat": 29.34583,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 779,
+    "slope": 13.5,
+    "aspect": 182,
+    "T1": 2.7,
+    "T7": 24.2,
+    "relief": 432,
+    "barrier": 324,
+    "town": "武陵源",
+    "town_km": 9.4,
+    "score": 0.653,
+    "rank": 4,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.96583,
+     29.9575
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 109.96583,
+    "lat": 29.9575,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 792,
+    "slope": 13.9,
+    "aspect": 195,
+    "T1": 2.6,
+    "T7": 24.8,
+    "relief": 275,
+    "barrier": 940,
+    "town": "鹤峰",
+    "town_km": 9.0,
+    "score": 0.651,
+    "rank": 5,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.0875,
+     29.92917
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.0875,
+    "lat": 29.92917,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 771,
+    "slope": 4.6,
+    "aspect": 176,
+    "T1": 2.5,
+    "T7": 24.6,
+    "relief": 365,
+    "barrier": 598,
+    "town": "鹤峰",
+    "town_km": 6.6,
+    "score": 0.651,
+    "rank": 6,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.48417,
+     29.28083
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.48417,
+    "lat": 29.28083,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 716,
+    "slope": 6.7,
+    "aspect": 160,
+    "T1": 3.0,
+    "T7": 24.7,
+    "relief": 297,
+    "barrier": 374,
+    "town": "武陵源",
+    "town_km": 9.5,
+    "score": 0.651,
+    "rank": 7,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.01917,
+     29.82417
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.01917,
+    "lat": 29.82417,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 768,
+    "slope": 14.1,
+    "aspect": 175,
+    "T1": 2.5,
+    "T7": 24.4,
+    "relief": 414,
+    "barrier": 343,
+    "town": "鹤峰",
+    "town_km": 8.5,
+    "score": 0.65,
+    "rank": 8,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.44583,
+     29.2875
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.44583,
+    "lat": 29.2875,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 808,
+    "slope": 9.2,
+    "aspect": 232,
+    "T1": 2.7,
+    "T7": 24.2,
+    "relief": 335,
+    "barrier": 295,
+    "town": "武陵源",
+    "town_km": 11.7,
+    "score": 0.648,
+    "rank": 9,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.21417,
+     29.31583
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.21417,
+    "lat": 29.31583,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 801,
+    "slope": 13.7,
+    "aspect": 214,
+    "T1": 3.1,
+    "T7": 24.3,
+    "relief": 442,
+    "barrier": 299,
+    "town": "桑植",
+    "town_km": 10.3,
+    "score": 0.641,
+    "rank": 10,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.99083,
+     29.89917
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 109.99083,
+    "lat": 29.89917,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 791,
+    "slope": 13.1,
+    "aspect": 184,
+    "T1": 2.6,
+    "T7": 24.7,
+    "relief": 417,
+    "barrier": 460,
+    "town": "鹤峰",
+    "town_km": 3.9,
+    "score": 0.64,
+    "rank": 11,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.94917,
+     29.87083
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 109.94917,
+    "lat": 29.87083,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 723,
+    "slope": 6.4,
+    "aspect": 181,
+    "T1": 2.5,
+    "T7": 24.5,
+    "relief": 501,
+    "barrier": 533,
+    "town": "鹤峰",
+    "town_km": 8.7,
+    "score": 0.635,
+    "rank": 12,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.4975,
+     29.3775
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.4975,
+    "lat": 29.3775,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 804,
+    "slope": 14.3,
+    "aspect": 188,
+    "T1": 2.6,
+    "T7": 24.2,
+    "relief": 742,
+    "barrier": 378,
+    "town": "武陵源",
+    "town_km": 5.2,
+    "score": 0.634,
+    "rank": 13,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.54917,
+     29.37083
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.54917,
+    "lat": 29.37083,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 730,
+    "slope": 4.1,
+    "aspect": 192,
+    "T1": 2.9,
+    "T7": 24.7,
+    "relief": 415,
+    "barrier": 420,
+    "town": "武陵源",
+    "town_km": 2.5,
+    "score": 0.628,
+    "rank": 14,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.14083,
+     29.90583
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.14083,
+    "lat": 29.90583,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 749,
+    "slope": 5.2,
+    "aspect": 177,
+    "T1": 2.5,
+    "T7": 24.6,
+    "relief": 631,
+    "barrier": 692,
+    "town": "鹤峰",
+    "town_km": 11.1,
+    "score": 0.627,
+    "rank": 15,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.03583,
+     29.90417
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.03583,
+    "lat": 29.90417,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 792,
+    "slope": 6.0,
+    "aspect": 192,
+    "T1": 2.6,
+    "T7": 24.6,
+    "relief": 523,
+    "barrier": 566,
+    "town": "鹤峰",
+    "town_km": 0.7,
+    "score": 0.626,
+    "rank": 16,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.0525,
+     29.86917
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.0525,
+    "lat": 29.86917,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 719,
+    "slope": 12.2,
+    "aspect": 184,
+    "T1": 2.6,
+    "T7": 24.6,
+    "relief": 693,
+    "barrier": 504,
+    "town": "鹤峰",
+    "town_km": 4.1,
+    "score": 0.626,
+    "rank": 17,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.02083,
+     29.99417
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.02083,
+    "lat": 29.99417,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 738,
+    "slope": 15.5,
+    "aspect": 164,
+    "T1": 2.5,
+    "T7": 24.8,
+    "relief": 418,
+    "barrier": 915,
+    "town": "鹤峰",
+    "town_km": 10.5,
+    "score": 0.626,
+    "rank": 18,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.90083,
+     29.96083
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.90083,
+    "lat": 29.96083,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 663,
+    "slope": 9.5,
+    "aspect": 186,
+    "T1": 2.6,
+    "T7": 25.2,
+    "relief": 303,
+    "barrier": 431,
+    "town": "壶瓶山镇",
+    "town_km": 12.1,
+    "score": 0.624,
+    "rank": 19,
+    "circle": "石门县城150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.08917,
+     29.85583
+    ]
+   },
+   "properties": {
+    "area": "石门县城150km",
+    "lon": 110.08917,
+    "lat": 29.85583,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 745,
+    "slope": 14.6,
+    "aspect": 219,
+    "T1": 2.5,
+    "T7": 24.4,
+    "relief": 790,
+    "barrier": 554,
+    "town": "鹤峰",
+    "town_km": 7.7,
+    "score": 0.623,
+    "rank": 20,
+    "circle": "石门县城150km"
+   }
+  }
+ ]
+}

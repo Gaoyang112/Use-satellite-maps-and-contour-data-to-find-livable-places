@@ -1,0 +1,341 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.56431,
+     29.37514
+    ]
+   },
+   "properties": {
+    "rank": 1,
+    "circle": "石门县城150km",
+    "seed_type": "夏凉#14",
+    "lon": 110.56431,
+    "lat": 29.37514,
+    "elev": 554,
+    "slope_30m": 0.0,
+    "mean_slope_150m": 4.0,
+    "steep_frac_500": 0.114,
+    "channel_dist_m": 215,
+    "shift_m": 1536,
+    "T1_C": 2.9,
+    "T7_C": 24.7,
+    "nearest_town": "武陵源",
+    "town_straight_km": 2.5,
+    "score": 0.76
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.08764,
+     29.39097
+    ]
+   },
+   "properties": {
+    "rank": 2,
+    "circle": "石门县城150km",
+    "seed_type": "折中#8",
+    "lon": 110.08764,
+    "lat": 29.39097,
+    "elev": 274,
+    "slope_30m": 4.9,
+    "mean_slope_150m": 3.9,
+    "steep_frac_500": 0.181,
+    "channel_dist_m": 97,
+    "shift_m": 982,
+    "T1_C": 4.8,
+    "T7_C": 27.1,
+    "nearest_town": "桑植",
+    "town_straight_km": 7.3,
+    "score": 0.718
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.96014,
+     29.95347
+    ]
+   },
+   "properties": {
+    "rank": 3,
+    "circle": "石门县城150km",
+    "seed_type": "夏凉#5",
+    "lon": 109.96014,
+    "lat": 29.95347,
+    "elev": 836,
+    "slope_30m": 1.4,
+    "mean_slope_150m": 5.8,
+    "steep_frac_500": 0.719,
+    "channel_dist_m": 294,
+    "shift_m": 687,
+    "T1_C": 2.6,
+    "T7_C": 24.8,
+    "nearest_town": "鹤峰",
+    "town_straight_km": 9.0,
+    "score": 0.687
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.13597,
+     29.34181
+    ]
+   },
+   "properties": {
+    "rank": 4,
+    "circle": "石门县城150km",
+    "seed_type": "折中#4",
+    "lon": 110.13597,
+    "lat": 29.34181,
+    "elev": 333,
+    "slope_30m": 4.2,
+    "mean_slope_150m": 5.5,
+    "steep_frac_500": 0.114,
+    "channel_dist_m": 97,
+    "shift_m": 1787,
+    "T1_C": 4.4,
+    "T7_C": 26.3,
+    "nearest_town": "桑植",
+    "town_straight_km": 8.1,
+    "score": 0.686
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.93681,
+     29.85875
+    ]
+   },
+   "properties": {
+    "rank": 5,
+    "circle": "石门县城150km",
+    "seed_type": "夏凉#12",
+    "lon": 109.93681,
+    "lat": 29.85875,
+    "elev": 1194,
+    "slope_30m": 4.3,
+    "mean_slope_150m": 6.7,
+    "steep_frac_500": 0.821,
+    "channel_dist_m": 418,
+    "shift_m": 1789,
+    "T1_C": 2.5,
+    "T7_C": 24.5,
+    "nearest_town": "鹤峰",
+    "town_straight_km": 8.7,
+    "score": 0.682
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.15653,
+     29.43042
+    ]
+   },
+   "properties": {
+    "rank": 6,
+    "circle": "石门县城150km",
+    "seed_type": "折中#2",
+    "lon": 110.15653,
+    "lat": 29.43042,
+    "elev": 346,
+    "slope_30m": 7.9,
+    "mean_slope_150m": 6.8,
+    "steep_frac_500": 0.204,
+    "channel_dist_m": 86,
+    "shift_m": 871,
+    "T1_C": 4.6,
+    "T7_C": 26.6,
+    "nearest_town": "桑植",
+    "town_straight_km": 3.9,
+    "score": 0.679
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.99486,
+     29.89292
+    ]
+   },
+   "properties": {
+    "rank": 7,
+    "circle": "石门县城150km",
+    "seed_type": "夏凉#11",
+    "lon": 109.99486,
+    "lat": 29.89292,
+    "elev": 539,
+    "slope_30m": 5.7,
+    "mean_slope_150m": 5.0,
+    "steep_frac_500": 0.788,
+    "channel_dist_m": 134,
+    "shift_m": 813,
+    "T1_C": 2.6,
+    "T7_C": 24.7,
+    "nearest_town": "鹤峰",
+    "town_straight_km": 3.9,
+    "score": 0.678
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.24264,
+     29.44708
+    ]
+   },
+   "properties": {
+    "rank": 8,
+    "circle": "石门县城150km",
+    "seed_type": "折中#6",
+    "lon": 110.24264,
+    "lat": 29.44708,
+    "elev": 328,
+    "slope_30m": 6.4,
+    "mean_slope_150m": 5.1,
+    "steep_frac_500": 0.053,
+    "channel_dist_m": 135,
+    "shift_m": 1068,
+    "T1_C": 4.5,
+    "T7_C": 26.7,
+    "nearest_town": "桑植",
+    "town_straight_km": 9.9,
+    "score": 0.675
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.24069,
+     29.33319
+    ]
+   },
+   "properties": {
+    "rank": 9,
+    "circle": "石门县城150km",
+    "seed_type": "折中#1",
+    "lon": 110.24069,
+    "lat": 29.33319,
+    "elev": 446,
+    "slope_30m": 7.0,
+    "mean_slope_150m": 7.9,
+    "steep_frac_500": 0.218,
+    "channel_dist_m": 215,
+    "shift_m": 1456,
+    "T1_C": 3.9,
+    "T7_C": 25.6,
+    "nearest_town": "桑植",
+    "town_straight_km": 8.8,
+    "score": 0.673
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.13208,
+     29.50514
+    ]
+   },
+   "properties": {
+    "rank": 10,
+    "circle": "石门县城150km",
+    "seed_type": "折中#9",
+    "lon": 110.13208,
+    "lat": 29.50514,
+    "elev": 408,
+    "slope_30m": 1.9,
+    "mean_slope_150m": 3.1,
+    "steep_frac_500": 0.051,
+    "channel_dist_m": 81,
+    "shift_m": 1336,
+    "T1_C": 4.3,
+    "T7_C": 26.2,
+    "nearest_town": "桑植",
+    "town_straight_km": 11.1,
+    "score": 0.672
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.02903,
+     29.89153
+    ]
+   },
+   "properties": {
+    "rank": 11,
+    "circle": "石门县城150km",
+    "seed_type": "夏凉#16",
+    "lon": 110.02903,
+    "lat": 29.89153,
+    "elev": 500,
+    "slope_30m": 8.6,
+    "mean_slope_150m": 4.9,
+    "steep_frac_500": 0.164,
+    "channel_dist_m": 86,
+    "shift_m": 1552,
+    "T1_C": 2.6,
+    "T7_C": 24.6,
+    "nearest_town": "鹤峰",
+    "town_straight_km": 0.7,
+    "score": 0.665
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.06458,
+     29.40681
+    ]
+   },
+   "properties": {
+    "rank": 12,
+    "circle": "石门县城150km",
+    "seed_type": "折中#5",
+    "lon": 110.06458,
+    "lat": 29.40681,
+    "elev": 568,
+    "slope_30m": 4.7,
+    "mean_slope_150m": 3.9,
+    "steep_frac_500": 0.515,
+    "channel_dist_m": 81,
+    "shift_m": 1689,
+    "T1_C": 4.1,
+    "T7_C": 25.9,
+    "nearest_town": "桑植",
+    "town_straight_km": 11.8,
+    "score": 0.663
+   }
+  }
+ ]
+}

@@ -1,0 +1,585 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.04583,
+     28.37417
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 114.04583,
+    "lat": 28.37417,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 713,
+    "slope": 10.8,
+    "aspect": 196,
+    "T1": 2.5,
+    "T7": 25.2,
+    "relief": 339,
+    "barrier": 352,
+    "town": "大围山镇",
+    "town_km": 9.4,
+    "score": 0.617,
+    "rank": 1,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.5225,
+     27.77083
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 111.5225,
+    "lat": 27.77083,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 690,
+    "slope": 6.7,
+    "aspect": 181,
+    "T1": 3.0,
+    "T7": 25.4,
+    "relief": 289,
+    "barrier": 286,
+    "town": "冷水江",
+    "town_km": 12.9,
+    "score": 0.603,
+    "rank": 2,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.6675,
+     27.24583
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 112.6675,
+    "lat": 27.24583,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 663,
+    "slope": 12.7,
+    "aspect": 92,
+    "T1": 2.5,
+    "T7": 25.0,
+    "relief": 431,
+    "barrier": 342,
+    "town": "南岳",
+    "town_km": 8.0,
+    "score": 0.595,
+    "rank": 3,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.10083,
+     28.3875
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 114.10083,
+    "lat": 28.3875,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 663,
+    "slope": 7.8,
+    "aspect": 181,
+    "T1": 2.5,
+    "T7": 25.2,
+    "relief": 634,
+    "barrier": 857,
+    "town": "大围山镇",
+    "town_km": 11.4,
+    "score": 0.594,
+    "rank": 4,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.93417,
+     28.51583
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 113.93417,
+    "lat": 28.51583,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 649,
+    "slope": 13.0,
+    "aspect": 166,
+    "T1": 2.6,
+    "T7": 25.3,
+    "relief": 458,
+    "barrier": 526,
+    "town": "大围山镇",
+    "town_km": 10.5,
+    "score": 0.589,
+    "rank": 5,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.8825,
+     28.55583
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 113.8825,
+    "lat": 28.55583,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 661,
+    "slope": 6.0,
+    "aspect": 245,
+    "T1": 2.6,
+    "T7": 25.3,
+    "relief": 414,
+    "barrier": 265,
+    "town": "加义镇",
+    "town_km": 11.2,
+    "score": 0.586,
+    "rank": 6,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.6575,
+     27.2825
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 112.6575,
+    "lat": 27.2825,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 688,
+    "slope": 12.4,
+    "aspect": 231,
+    "T1": 2.5,
+    "T7": 25.0,
+    "relief": 458,
+    "barrier": 415,
+    "town": "南岳",
+    "town_km": 6.5,
+    "score": 0.585,
+    "rank": 7,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.0575,
+     28.41417
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 114.0575,
+    "lat": 28.41417,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 668,
+    "slope": 7.4,
+    "aspect": 206,
+    "T1": 2.5,
+    "T7": 25.2,
+    "relief": 580,
+    "barrier": 413,
+    "town": "大围山镇",
+    "town_km": 6.2,
+    "score": 0.584,
+    "rank": 8,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.6275,
+     27.2275
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 112.6275,
+    "lat": 27.2275,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 672,
+    "slope": 8.3,
+    "aspect": 218,
+    "T1": 2.6,
+    "T7": 25.2,
+    "relief": 380,
+    "barrier": 216,
+    "town": "南岳",
+    "town_km": 12.2,
+    "score": 0.581,
+    "rank": 9,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.69417,
+     27.2775
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 112.69417,
+    "lat": 27.2775,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 669,
+    "slope": 12.7,
+    "aspect": 165,
+    "T1": 2.5,
+    "T7": 25.0,
+    "relief": 605,
+    "barrier": 489,
+    "town": "南岳",
+    "town_km": 3.6,
+    "score": 0.569,
+    "rank": 10,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.0675,
+     28.54417
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 114.0675,
+    "lat": 28.54417,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 644,
+    "slope": 6.9,
+    "aspect": 183,
+    "T1": 2.7,
+    "T7": 25.5,
+    "relief": 363,
+    "barrier": 194,
+    "town": "大围山镇",
+    "town_km": 11.3,
+    "score": 0.558,
+    "rank": 11,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.10583,
+     28.54083
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 114.10583,
+    "lat": 28.54083,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 639,
+    "slope": 9.9,
+    "aspect": 184,
+    "T1": 2.7,
+    "T7": 25.5,
+    "relief": 228,
+    "barrier": 185,
+    "town": "大围山镇",
+    "town_km": 13.2,
+    "score": 0.553,
+    "rank": 12,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.8175,
+     28.53417
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 113.8175,
+    "lat": 28.53417,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 630,
+    "slope": 14.8,
+    "aspect": 244,
+    "T1": 2.6,
+    "T7": 25.2,
+    "relief": 703,
+    "barrier": 422,
+    "town": "加义镇",
+    "town_km": 13.3,
+    "score": 0.552,
+    "rank": 13,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.4875,
+     27.7875
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 111.4875,
+    "lat": 27.7875,
+    "region": "湖南",
+    "category": "冬暖优先",
+    "elev": 593,
+    "slope": 8.0,
+    "aspect": 161,
+    "T1": 3.2,
+    "T7": 25.7,
+    "relief": 246,
+    "barrier": 191,
+    "town": "冷水江",
+    "town_km": 12.2,
+    "score": 0.551,
+    "rank": 14,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.12917,
+     28.49583
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 114.12917,
+    "lat": 28.49583,
+    "region": "湖南",
+    "category": "冬暖优先",
+    "elev": 523,
+    "slope": 11.6,
+    "aspect": 182,
+    "T1": 2.9,
+    "T7": 25.9,
+    "relief": 382,
+    "barrier": 261,
+    "town": "大围山镇",
+    "town_km": 12.4,
+    "score": 0.548,
+    "rank": 15,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.0125,
+     28.5425
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 114.0125,
+    "lat": 28.5425,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 580,
+    "slope": 10.2,
+    "aspect": 176,
+    "T1": 2.6,
+    "T7": 25.4,
+    "relief": 327,
+    "barrier": 146,
+    "town": "大围山镇",
+    "town_km": 9.8,
+    "score": 0.546,
+    "rank": 16,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.96917,
+     28.56417
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 113.96917,
+    "lat": 28.56417,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 665,
+    "slope": 14.4,
+    "aspect": 173,
+    "T1": 2.5,
+    "T7": 25.2,
+    "relief": 282,
+    "barrier": 108,
+    "town": "大围山镇",
+    "town_km": 13.0,
+    "score": 0.546,
+    "rank": 17,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.8975,
+     28.5125
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 113.8975,
+    "lat": 28.5125,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 647,
+    "slope": 16.4,
+    "aspect": 148,
+    "T1": 2.5,
+    "T7": 25.2,
+    "relief": 745,
+    "barrier": 580,
+    "town": "大围山镇",
+    "town_km": 13.4,
+    "score": 0.544,
+    "rank": 18,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.72917,
+     27.2975
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 112.72917,
+    "lat": 27.2975,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 730,
+    "slope": 12.0,
+    "aspect": 194,
+    "T1": 2.6,
+    "T7": 25.1,
+    "relief": 512,
+    "barrier": 231,
+    "town": "南岳",
+    "town_km": 1.0,
+    "score": 0.539,
+    "rank": 19,
+    "circle": "长沙岳麓区150km"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9575,
+     28.59917
+    ]
+   },
+   "properties": {
+    "area": "长沙岳麓区150km",
+    "lon": 113.9575,
+    "lat": 28.59917,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 616,
+    "slope": 12.8,
+    "aspect": 147,
+    "T1": 2.6,
+    "T7": 25.3,
+    "relief": 277,
+    "barrier": 59,
+    "town": "加义镇",
+    "town_km": 12.6,
+    "score": 0.531,
+    "rank": 20,
+    "circle": "长沙岳麓区150km"
+   }
+  }
+ ]
+}

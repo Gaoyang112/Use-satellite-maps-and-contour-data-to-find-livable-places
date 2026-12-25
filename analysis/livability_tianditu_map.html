@@ -94,6 +94,8 @@
       <select id="dsSel">
         <option value="regional" selected>全区域 Top40（滇黔桂+湖南）</option>
         <option value="baise">百色 100km Top15</option>
+        <option value="shimen">石门县城 150km · 30m精修 Top12</option>
+        <option value="yuelu">长沙岳麓区 150km · 30m精修 Top12</option>
       </select>
       <input id="keyInput" type="password" autocomplete="off" placeholder="粘贴天地图 Key（浏览器端）">
       <button id="applyKey" class="primary">加载天地图</button>
@@ -163,11 +165,12 @@ let tileNodes = new Map();
 let failCount = 0;
 if(key) keyInput.value = key;
 
-function candidates(){ return ds==='regional'?DATA_REGIONAL:DATA_BAISE; }
-function towns(){ return ds==='regional'?TOWNS_REGIONAL:TOWNS_BAISE; }
-function localBounds(){ return ds==='regional'?LOCAL_REGIONAL:LOCAL_BAISE; }
-function localSrc(){ return ds==='regional'?'regional_hillshade.png':'baise_hillshade.png'; }
-function colorOf(c){ return c.category==='冬暖夏凉兼得'?'#b91c1c':(c.category==='夏凉优先'?'#d97706':'#eab308'); }
+function candidates(){ return ds==='shimen'?DATA_SHIMEN:(ds==='yuelu'?DATA_YUELU:(ds==='regional'?DATA_REGIONAL:DATA_BAISE)); }
+function towns(){ return ds==='baise'?TOWNS_BAISE:TOWNS_REGIONAL; }
+function localBounds(){ return ds==='baise'?LOCAL_BAISE:LOCAL_REGIONAL; }
+function localSrc(){ return ds==='baise'?'baise_hillshade.png':'regional_hillshade.png'; }
+function colorOf(c){ return c.category==='冬暖夏凉兼得'?'#b91c1c':(c.category==='30m精修台地'?'#0d9488':(c.category==='夏凉优先'?'#d97706':'#eab308')); }
+const DS_TITLE={regional:'全区域 Top40',baise:'百色 100km Top15',shimen:'石门县城 150km · 30m精修 Top12',yuelu:'长沙岳麓区 150km · 30m精修 Top12'};
 function lonToX(lon,z){ return (lon+180)/360*TS*Math.pow(2,z); }
 function latToY(lat,z){ const s=Math.sin(lat*Math.PI/180); return (0.5-Math.log((1+s)/(1-s))/(4*Math.PI))*TS*Math.pow(2,z); }
 function xToLon(x,z){ return x/(TS*Math.pow(2,z))*360-180; }
@@ -181,15 +184,16 @@ function tdtUrl(sub,layer,z,x,y,k){
 function buildList(){
   const box=document.getElementById('list');
   box.innerHTML='';
-  document.getElementById('listTitle').textContent = ds==='regional'?'全区域 Top40':'百色 100km Top15';
+  document.getElementById('listTitle').textContent = DS_TITLE[ds];
   candidates().forEach(c=>{
     const d=document.createElement('div');
     d.className='row'+(selected===c.rank?' active':'');
     d.dataset.rank=c.rank;
-    const tag = ds==='regional'?`${c.region} · ${c.category}`:'冬暖夏凉兼得';
+    const tag = ['shimen','yuelu'].includes(ds) ? `${c.seed_type} · ${c.category}` : (ds==='regional'?`${c.region} · ${c.category}`:'冬暖夏凉兼得');
+    const sl = c.slope_30m!==undefined ? `30m坡度 ${c.slope_30m}°` : `坡度 ${c.slope}°`;
     d.innerHTML=`<div class="badge" style="background:${colorOf(c)}">${c.rank}</div>
       <div class="rowmain"><div class="rowtitle">${c.town}方向 · ${c.elev} m · ${c.T1}/${c.T7}℃</div>
-      <div class="rowsub">${tag} · 坡度 ${c.slope}° · 距${c.town} ${c.town_km} km</div></div>
+      <div class="rowsub">${tag} · ${sl} · 距${c.town} ${c.town_km} km</div></div>
       <div class="score">${c.score.toFixed(3)}</div>`;
     d.onclick=()=>select(c.rank,true);
     box.appendChild(d);
@@ -202,6 +206,13 @@ function showDetail(c){
   const adir=dirs[Math.round(c.aspect/45)%8];
   const title = c.area ? `${c.area} · 片区最佳` : `候选点 #${c.rank}`;
   const pill = `<span class="pill ${c.category==='夏凉优先'?'cool':''}">${c.category}</span>`;
+  const terrainRows = c.slope_30m!==undefined
+    ? `<div><span>30m / 150m 坡度</span><span>${c.slope_30m}° / ${c.slope}°</span></div>
+       <div><span>距 D8 汇流沟道</span><span>${c.channel_dist_m} m</span></div>
+       <div><span>来源种子</span><span>${c.seed_type}</span></div>`
+    : `<div><span>坡度 / 坡向</span><span>${c.slope}° / ${adir}</span></div>
+       <div><span>北向屏障</span><span>+${c.barrier} m</span></div>
+       <div><span>地形起伏</span><span>${c.relief} m</span></div>`;
   detailEl.style.display='block';
   detailEl.innerHTML=`<h3>${title}${pill} <small>得分 ${c.score.toFixed(3)} · ${c.region}</small></h3>
     <div class="kv">
@@ -209,9 +220,7 @@ function showDetail(c){
       <div><span>海拔</span><span>${c.elev} m</span></div>
       <div><span>估 1 月均温</span><span>${c.T1} ℃</span></div>
       <div><span>估 7 月均温</span><span>${c.T7} ℃</span></div>
-      <div><span>坡度 / 坡向</span><span>${c.slope}° / ${adir}</span></div>
-      <div><span>北向屏障</span><span>+${c.barrier} m</span></div>
-      <div><span>地形起伏</span><span>${c.relief} m</span></div>
+      ${terrainRows}
       <div><span>车程估算</span><span>≈ ${roadMin} 分钟</span></div>
     </div>
     <div class="detail-btns">
@@ -322,7 +331,7 @@ function render(){
 
   // town markers
   markersEl.querySelectorAll('.town,.marker.ab').forEach(n=>n.remove());
-  const showTowns = ds==='baise' || zoom>=9;
+  const showTowns = ds!=='regional' || zoom>=9;
   if(showTowns){
     towns().forEach(([name,lon,lat])=>{
       const px=sx(lonToX(lon,zoom)), py=sy(latToY(lat,zoom));

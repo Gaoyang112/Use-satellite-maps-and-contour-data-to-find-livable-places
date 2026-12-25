@@ -860,12 +860,12 @@
     "slope": 5.0,
     "aspect": 171,
     "T1": 3.9,
-    "T7": 24.6,
+    "T7": 24.3,
     "relief": 232,
     "barrier": 258,
     "town": "通道",
     "town_km": 8.1,
-    "score": 0.656,
+    "score": 0.668,
     "rank": 31
    }
   },
@@ -888,13 +888,153 @@
     "slope": 13.2,
     "aspect": 158,
     "T1": 4.0,
-    "T7": 24.6,
+    "T7": 24.3,
     "relief": 355,
     "barrier": 280,
     "town": "通道",
     "town_km": 11.5,
-    "score": 0.648,
+    "score": 0.657,
     "rank": 32
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.39583,
+     25.1575
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 112.39583,
+    "lat": 25.1575,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 993,
+    "slope": 10.2,
+    "aspect": 128,
+    "T1": 3.5,
+    "T7": 24.0,
+    "relief": 316,
+    "barrier": 502,
+    "town": "嘉禾",
+    "town_km": 12.5,
+    "score": 0.656,
+    "rank": 33
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.2275,
+     26.26417
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 110.2275,
+    "lat": 26.26417,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 760,
+    "slope": 10.9,
+    "aspect": 159,
+    "T1": 3.5,
+    "T7": 24.4,
+    "relief": 302,
+    "barrier": 277,
+    "town": "城步",
+    "town_km": 12.8,
+    "score": 0.65,
+    "rank": 34
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.59583,
+     25.48083
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 113.59583,
+    "lat": 25.48083,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 848,
+    "slope": 9.5,
+    "aspect": 128,
+    "T1": 3.5,
+    "T7": 24.7,
+    "relief": 227,
+    "barrier": 307,
+    "town": "汝城",
+    "town_km": 12.1,
+    "score": 0.648,
+    "rank": 35
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.3625,
+     26.33583
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 110.3625,
+    "lat": 26.33583,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 753,
+    "slope": 7.1,
+    "aspect": 166,
+    "T1": 3.5,
+    "T7": 24.7,
+    "relief": 327,
+    "barrier": 431,
+    "town": "城步",
+    "town_km": 9.1,
+    "score": 0.648,
+    "rank": 36
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.7725,
+     25.12583
+    ]
+   },
+   "properties": {
+    "area": "",
+    "lon": 111.7725,
+    "lat": 25.12583,
+    "region": "湖南",
+    "category": "夏凉优先",
+    "elev": 932,
+    "slope": 12.7,
+    "aspect": 178,
+    "T1": 4.0,
+    "T7": 24.5,
+    "relief": 441,
+    "barrier": 469,
+    "town": "江华",
+    "town_km": 3.6,
+    "score": 0.644,
+    "rank": 37
    }
   },
   {
@@ -916,152 +1056,12 @@
     "slope": 13.4,
     "aspect": 175,
     "T1": 3.6,
-    "T7": 24.6,
+    "T7": 24.3,
     "relief": 463,
     "barrier": 280,
     "town": "靖州",
     "town_km": 11.2,
-    "score": 0.635,
-    "rank": 33
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     112.39417,
-     25.15917
-    ]
-   },
-   "properties": {
-    "area": "",
-    "lon": 112.39417,
-    "lat": 25.15917,
-    "region": "湖南",
-    "category": "夏凉优先",
-    "elev": 1054,
-    "slope": 9.2,
-    "aspect": 150,
-    "T1": 3.5,
-    "T7": 24.9,
-    "relief": 325,
-    "barrier": 435,
-    "town": "嘉禾",
-    "town_km": 12.3,
-    "score": 0.633,
-    "rank": 34
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     111.80417,
-     25.17083
-    ]
-   },
-   "properties": {
-    "area": "",
-    "lon": 111.80417,
-    "lat": 25.17083,
-    "region": "湖南",
-    "category": "夏凉优先",
-    "elev": 1092,
-    "slope": 6.7,
-    "aspect": 278,
-    "T1": 3.5,
-    "T7": 24.6,
-    "relief": 399,
-    "barrier": 432,
-    "town": "江华",
-    "town_km": 9.5,
-    "score": 0.625,
-    "rank": 35
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     110.2275,
-     26.26417
-    ]
-   },
-   "properties": {
-    "area": "",
-    "lon": 110.2275,
-    "lat": 26.26417,
-    "region": "湖南",
-    "category": "夏凉优先",
-    "elev": 760,
-    "slope": 10.9,
-    "aspect": 159,
-    "T1": 3.6,
-    "T7": 25.0,
-    "relief": 302,
-    "barrier": 277,
-    "town": "城步",
-    "town_km": 12.8,
-    "score": 0.624,
-    "rank": 36
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     110.20083,
-     26.35417
-    ]
-   },
-   "properties": {
-    "area": "",
-    "lon": 110.20083,
-    "lat": 26.35417,
-    "region": "湖南",
-    "category": "夏凉优先",
-    "elev": 817,
-    "slope": 4.8,
-    "aspect": 188,
-    "T1": 3.5,
-    "T7": 24.9,
-    "relief": 499,
-    "barrier": 786,
-    "town": "城步",
-    "town_km": 8.1,
-    "score": 0.618,
-    "rank": 37
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     110.3825,
-     26.3975
-    ]
-   },
-   "properties": {
-    "area": "",
-    "lon": 110.3825,
-    "lat": 26.3975,
-    "region": "湖南",
-    "category": "夏凉优先",
-    "elev": 777,
-    "slope": 10.1,
-    "aspect": 153,
-    "T1": 3.5,
-    "T7": 25.1,
-    "relief": 341,
-    "barrier": 306,
-    "town": "城步",
-    "town_km": 10.7,
-    "score": 0.617,
+    "score": 0.644,
     "rank": 38
    }
   },
@@ -1070,26 +1070,26 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     109.8325,
-     26.04917
+     113.73083,
+     25.49583
     ]
    },
    "properties": {
     "area": "",
-    "lon": 109.8325,
-    "lat": 26.04917,
+    "lon": 113.73083,
+    "lat": 25.49583,
     "region": "湖南",
     "category": "夏凉优先",
-    "elev": 766,
-    "slope": 9.6,
-    "aspect": 180,
-    "T1": 3.9,
-    "T7": 24.7,
-    "relief": 399,
-    "barrier": 278,
-    "town": "通道",
-    "town_km": 13.3,
-    "score": 0.617,
+    "elev": 806,
+    "slope": 3.9,
+    "aspect": 174,
+    "T1": 3.5,
+    "T7": 24.8,
+    "relief": 342,
+    "barrier": 552,
+    "town": "汝城",
+    "town_km": 7.2,
+    "score": 0.643,
     "rank": 39
    }
   },
@@ -1098,26 +1098,26 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     110.3675,
-     26.3375
+     111.78417,
+     25.19583
     ]
    },
    "properties": {
     "area": "",
-    "lon": 110.3675,
-    "lat": 26.3375,
+    "lon": 111.78417,
+    "lat": 25.19583,
     "region": "湖南",
     "category": "夏凉优先",
-    "elev": 748,
-    "slope": 13.4,
-    "aspect": 210,
-    "T1": 3.5,
-    "T7": 25.1,
-    "relief": 392,
-    "barrier": 523,
-    "town": "城步",
-    "town_km": 9.5,
-    "score": 0.61,
+    "elev": 1012,
+    "slope": 11.4,
+    "aspect": 110,
+    "T1": 3.9,
+    "T7": 24.4,
+    "relief": 371,
+    "barrier": 296,
+    "town": "江华",
+    "town_km": 11.1,
+    "score": 0.64,
     "rank": 40
    }
   }

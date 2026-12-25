@@ -1,0 +1,341 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.67875,
+     27.23431
+    ]
+   },
+   "properties": {
+    "rank": 1,
+    "circle": "长沙岳麓区150km",
+    "seed_type": "夏凉#3",
+    "lon": 112.67875,
+    "lat": 27.23431,
+    "elev": 743,
+    "slope_30m": 12.1,
+    "mean_slope_150m": 6.0,
+    "steep_frac_500": 0.528,
+    "channel_dist_m": 264,
+    "shift_m": 1672,
+    "T1_C": 2.5,
+    "T7_C": 25.0,
+    "nearest_town": "南岳",
+    "town_straight_km": 8.0,
+    "score": 0.663
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.52875,
+     27.69792
+    ]
+   },
+   "properties": {
+    "rank": 2,
+    "circle": "长沙岳麓区150km",
+    "seed_type": "折中#2",
+    "lon": 111.52875,
+    "lat": 27.69792,
+    "elev": 347,
+    "slope_30m": 0.0,
+    "mean_slope_150m": 0.0,
+    "steep_frac_500": 0.121,
+    "channel_dist_m": 142,
+    "shift_m": 676,
+    "T1_C": 4.2,
+    "T7_C": 27.2,
+    "nearest_town": "冷水江",
+    "town_straight_km": 9.3,
+    "score": 0.657
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.65958,
+     27.27403
+    ]
+   },
+   "properties": {
+    "rank": 3,
+    "circle": "长沙岳麓区150km",
+    "seed_type": "夏凉#7",
+    "lon": 112.65958,
+    "lat": 27.27403,
+    "elev": 815,
+    "slope_30m": 3.7,
+    "mean_slope_150m": 8.5,
+    "steep_frac_500": 0.478,
+    "channel_dist_m": 291,
+    "shift_m": 941,
+    "T1_C": 2.5,
+    "T7_C": 25.0,
+    "nearest_town": "南岳",
+    "town_straight_km": 6.5,
+    "score": 0.638
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.51486,
+     27.77292
+    ]
+   },
+   "properties": {
+    "rank": 4,
+    "circle": "长沙岳麓区150km",
+    "seed_type": "夏凉#2",
+    "lon": 111.51486,
+    "lat": 27.77292,
+    "elev": 589,
+    "slope_30m": 4.6,
+    "mean_slope_150m": 4.7,
+    "steep_frac_500": 0.455,
+    "channel_dist_m": 235,
+    "shift_m": 805,
+    "T1_C": 3.0,
+    "T7_C": 25.4,
+    "nearest_town": "冷水江",
+    "town_straight_km": 12.9,
+    "score": 0.637
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.31514,
+     27.48875
+    ]
+   },
+   "properties": {
+    "rank": 5,
+    "circle": "长沙岳麓区150km",
+    "seed_type": "折中#8",
+    "lon": 112.31514,
+    "lat": 27.48875,
+    "elev": 148,
+    "slope_30m": 1.0,
+    "mean_slope_150m": 3.1,
+    "steep_frac_500": 0.015,
+    "channel_dist_m": 214,
+    "shift_m": 1578,
+    "T1_C": 3.9,
+    "T7_C": 27.4,
+    "nearest_town": "双峰",
+    "town_straight_km": 11.4,
+    "score": 0.626
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.98653,
+     28.52653
+    ]
+   },
+   "properties": {
+    "rank": 6,
+    "circle": "长沙岳麓区150km",
+    "seed_type": "折中#10",
+    "lon": 113.98653,
+    "lat": 28.52653,
+    "elev": 207,
+    "slope_30m": 5.0,
+    "mean_slope_150m": 5.6,
+    "steep_frac_500": 0.595,
+    "channel_dist_m": 136,
+    "shift_m": 1480,
+    "T1_C": 3.3,
+    "T7_C": 26.4,
+    "nearest_town": "大围山镇",
+    "town_straight_km": 7.8,
+    "score": 0.607
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.62431,
+     27.23125
+    ]
+   },
+   "properties": {
+    "rank": 7,
+    "circle": "长沙岳麓区150km",
+    "seed_type": "夏凉#9",
+    "lon": 112.62431,
+    "lat": 27.23125,
+    "elev": 779,
+    "slope_30m": 2.3,
+    "mean_slope_150m": 6.8,
+    "steep_frac_500": 0.701,
+    "channel_dist_m": 368,
+    "shift_m": 542,
+    "T1_C": 2.6,
+    "T7_C": 25.2,
+    "nearest_town": "南岳",
+    "town_straight_km": 12.2,
+    "score": 0.605
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.94347,
+     28.50569
+    ]
+   },
+   "properties": {
+    "rank": 8,
+    "circle": "长沙岳麓区150km",
+    "seed_type": "夏凉#5",
+    "lon": 113.94347,
+    "lat": 28.50569,
+    "elev": 498,
+    "slope_30m": 8.4,
+    "mean_slope_150m": 6.0,
+    "steep_frac_500": 0.479,
+    "channel_dist_m": 190,
+    "shift_m": 1424,
+    "T1_C": 2.6,
+    "T7_C": 25.3,
+    "nearest_town": "大围山镇",
+    "town_straight_km": 10.5,
+    "score": 0.591
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.49181,
+     27.77597
+    ]
+   },
+   "properties": {
+    "rank": 9,
+    "circle": "长沙岳麓区150km",
+    "seed_type": "夏凉#14",
+    "lon": 111.49181,
+    "lat": 27.77597,
+    "elev": 631,
+    "slope_30m": 4.9,
+    "mean_slope_150m": 4.8,
+    "steep_frac_500": 0.126,
+    "channel_dist_m": 87,
+    "shift_m": 1324,
+    "T1_C": 3.2,
+    "T7_C": 25.7,
+    "nearest_town": "冷水江",
+    "town_straight_km": 12.2,
+    "score": 0.579
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.73542,
+     27.29625
+    ]
+   },
+   "properties": {
+    "rank": 10,
+    "circle": "长沙岳麓区150km",
+    "seed_type": "夏凉#19",
+    "lon": 112.73542,
+    "lat": 27.29625,
+    "elev": 566,
+    "slope_30m": 5.5,
+    "mean_slope_150m": 7.2,
+    "steep_frac_500": 0.564,
+    "channel_dist_m": 55,
+    "shift_m": 617,
+    "T1_C": 2.6,
+    "T7_C": 25.1,
+    "nearest_town": "南岳",
+    "town_straight_km": 1.0,
+    "score": 0.573
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.06292,
+     28.41653
+    ]
+   },
+   "properties": {
+    "rank": 11,
+    "circle": "长沙岳麓区150km",
+    "seed_type": "夏凉#8",
+    "lon": 114.06292,
+    "lat": 28.41653,
+    "elev": 697,
+    "slope_30m": 1.4,
+    "mean_slope_150m": 6.5,
+    "steep_frac_500": 0.408,
+    "channel_dist_m": 54,
+    "shift_m": 572,
+    "T1_C": 2.5,
+    "T7_C": 25.2,
+    "nearest_town": "大围山镇",
+    "town_straight_km": 6.2,
+    "score": 0.572
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.62403,
+     27.27097
+    ]
+   },
+   "properties": {
+    "rank": 12,
+    "circle": "长沙岳麓区150km",
+    "seed_type": "折中#7",
+    "lon": 112.62403,
+    "lat": 27.27097,
+    "elev": 288,
+    "slope_30m": 1.0,
+    "mean_slope_150m": 4.6,
+    "steep_frac_500": 0.394,
+    "channel_dist_m": 77,
+    "shift_m": 732,
+    "T1_C": 4.0,
+    "T7_C": 27.4,
+    "nearest_town": "南岳",
+    "town_straight_km": 10.6,
+    "score": 0.572
+   }
+  }
+ ]
+}
