@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>百色 100km 宜居候选点 · 天地图影像叠加</title>
+<style>
+  :root{
+    --bg:#f5f7fa; --panel:#ffffff; --line:#e3e8ef; --text:#1f2937; --muted:#6b7280;
+    --accent:#b91c1c; --accent2:#d97706; --blue:#1d4ed8; --shadow:0 2px 10px rgba(15,23,42,.10);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;font:13px/1.45 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:var(--text);background:var(--bg)}
+  #app{display:flex;flex-direction:column;height:100vh;overflow:hidden}
+  header{background:var(--panel);border-bottom:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;box-shadow:0 1px 4px rgba(0,0,0,.04);z-index:20}
+  .brand{font-size:15px;font-weight:700;letter-spacing:.2px;white-space:nowrap}
+  .brand small{display:block;font-size:11px;color:var(--muted);font-weight:400}
+  .controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;flex:1}
+  input[type=password],select{border:1px solid #cbd5e1;border-radius:6px;padding:6px 9px;font:inherit;background:#fff;color:var(--text)}
+  input[type=password]{width:250px;font-family:Consolas,monospace;font-size:12px}
+  select{cursor:pointer}
+  button{border:1px solid #cbd5e1;background:#fff;color:var(--text);border-radius:6px;padding:6px 11px;font:inherit;cursor:pointer;white-space:nowrap}
+  button:hover{background:#f1f5f9;border-color:#94a3b8}
+  button.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+  button.primary:hover{background:#1e40af}
+  label.chk{display:flex;align-items:center;gap:4px;color:var(--muted);white-space:nowrap;cursor:pointer}
+  #status{font-size:11px;color:var(--muted);padding:4px 8px;border-radius:99px;background:#f1f5f9;white-space:nowrap}
+  #status.err{color:#991b1b;background:#fee2e2}
+  #status.ok{color:#166534;background:#dcfce7}
+  main{flex:1;display:flex;min-height:0}
+  aside{width:330px;flex:none;background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0}
+  .aside-head{padding:11px 14px;border-bottom:1px solid var(--line);font-weight:700;display:flex;justify-content:space-between;align-items:center}
+  .aside-head span{font-size:11px;font-weight:400;color:var(--muted)}
+  #list{overflow:auto;flex:1}
+  .row{display:flex;gap:10px;align-items:center;padding:9px 12px;border-bottom:1px solid #f1f5f9;cursor:pointer}
+  .row:hover{background:#f8fafc}
+  .row.active{background:#fef2f2;border-left:3px solid var(--accent);padding-left:9px}
+  .badge{width:24px;height:24px;border-radius:50%;color:#fff;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center;flex:none}
+  .rowmain{flex:1;min-width:0}
+  .rowtitle{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .rowsub{font-size:11px;color:var(--muted);margin-top:2px}
+  .score{font-weight:700;color:var(--accent);font-size:12px}
+  .aside-foot{padding:9px 12px;font-size:11px;color:var(--muted);border-top:1px solid var(--line);background:#fafbfc}
+  #mapWrap{flex:1;position:relative;min-width:0;overflow:hidden;background:#e8edf2}
+  #map{position:absolute;inset:0;overflow:hidden;cursor:grab;user-select:none}
+  #map.dragging{cursor:grabbing}
+  #tiles,#localLayer,#markers,#overlay{position:absolute;inset:0;pointer-events:none}
+  #tiles img{position:absolute;image-rendering:auto}
+  #localLayer img{position:absolute;max-width:none}
+  #overlay{overflow:visible}
+  .marker{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;cursor:pointer;width:26px;height:26px;border-radius:50%;
+    border:2px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.45);color:#fff;font-weight:700;font-size:12px;
+    display:flex;align-items:center;justify-content:center;transition:transform .12s}
+  .marker:hover{transform:translate(-50%,-50%) scale(1.18)}
+  .marker.sel{width:32px;height:32px;font-size:14px;outline:3px solid rgba(185,28,28,.35);z-index:5}
+  .marker .tag{position:absolute;top:-19px;left:50%;transform:translateX(-50%);background:rgba(17,24,39,.82);color:#fff;
+    font-size:10px;padding:1px 5px;border-radius:3px;white-space:nowrap;opacity:0;pointer-events:none}
+  .marker:hover .tag{opacity:1}
+  .town{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;cursor:pointer;font-size:11px;color:#111827;
+    text-shadow:0 1px 2px #fff,0 -1px 2px #fff,1px 0 2px #fff,-1px 0 2px #fff;white-space:nowrap}
+  .town i{display:inline-block;width:8px;height:8px;background:#1e293b;border:1px solid #fff;margin-right:3px;vertical-align:middle}
+  .float{position:absolute;background:rgba(255,255,255,.96);border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow);z-index:10}
+  #detail{left:14px;bottom:14px;width:340px;padding:12px 14px;display:none}
+  #detail h3{margin:0 0 6px;font-size:14px;display:flex;justify-content:space-between;align-items:center}
+  #detail h3 small{font-size:11px;color:var(--muted);font-weight:400}
+  .kv{display:grid;grid-template-columns:1fr 1fr;gap:3px 10px;font-size:12px}
+  .kv div{display:flex;justify-content:space-between;border-bottom:1px dashed #edf1f5;padding:2px 0}
+  .kv span:first-child{color:var(--muted)}
+  .detail-btns{display:flex;gap:6px;margin-top:9px}
+  .detail-btns button{padding:4px 8px;font-size:11px}
+  #poiBox{margin-top:8px;font-size:11px;max-height:150px;overflow:auto;border-top:1px solid var(--line);padding-top:6px;display:none}
+  #poiBox b{display:block;margin:4px 0 2px;color:#1e40af}
+  #poiBox .poi{padding:2px 0;color:#374151}
+  #legend{right:14px;bottom:14px;padding:9px 11px;font-size:11px;line-height:1.7}
+  #legend .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+  #zoomBox{right:14px;top:14px;display:flex;flex-direction:column;overflow:hidden}
+  #zoomBox button{border:0;border-bottom:1px solid var(--line);width:32px;height:32px;font-size:16px;border-radius:0}
+  #zoomBox button:last-child{border-bottom:0}
+  #scaleBar{left:14px;top:14px;padding:4px 8px;font-size:11px}
+  .hint{color:var(--muted);font-size:11px}
+  @media(max-width:900px){aside{width:260px}#detail{width:290px}input[type=password]{width:170px}}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="brand">百色 100km 宜居候选点 · 天地图影像叠加<small>ASTER GDEM V3 30m + 常年气候值 · 15 个候选点</small></div>
+    <div class="controls">
+      <input id="keyInput" type="password" autocomplete="off" placeholder="粘贴天地图 Key（浏览器端）">
+      <button id="applyKey" class="primary">加载天地图</button>
+      <select id="layerSel">
+        <option value="img">影像底图 img_w</option>
+        <option value="ter">地形晕渲 ter_w</option>
+        <option value="vec">矢量底图 vec_w</option>
+        <option value="local" selected>本地 DEM 地形（离线）</option>
+      </select>
+      <label class="chk"><input type="checkbox" id="annoChk" checked> 注记</label>
+      <button id="fitBtn">全部候选</button>
+      <span id="status">本地 DEM 地形 · 填入 Key 后可切换天地图影像</span>
+    </div>
+  </header>
+  <main>
+    <aside>
+      <div class="aside-head">候选点排序 <span>按综合适宜性得分</span></div>
+      <div id="list"></div>
+      <div class="aside-foot">点击行定位；红圈为约 30 分钟车程估算范围（直线 ≈14 km）。Key 仅存本机浏览器，不写入文件或 Git。</div>
+    </aside>
+    <div id="mapWrap">
+      <div id="map">
+        <div id="tiles"></div>
+        <div id="localLayer"><img id="localImg" src="baise_hillshade.png" alt="本地 DEM 地形"></div>
+        <svg id="overlay"></svg>
+        <div id="markers"></div>
+      </div>
+      <div id="scaleBar" class="float">比例尺</div>
+      <div id="zoomBox" class="float"><button id="zin" title="放大">+</button><button id="zout" title="缩小">−</button></div>
+      <div id="detail" class="float"></div>
+      <div id="legend" class="float">
+        <div><span class="dot" style="background:#b91c1c"></span>1–3 名　<span class="dot" style="background:#d97706"></span>4–8 名　<span class="dot" style="background:#eab308"></span>9–15 名</div>
+        <div><i style="display:inline-block;width:8px;height:8px;background:#1e293b;border:1px solid #fff;margin-right:4px"></i>集镇锚点（医院 / 农贸市场）</div>
+        <div class="hint">虚线圈：直线约 14 km ≈ 山路 20 km ≈ 30 分钟</div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script>
+// Compliance: never embed a usable key. Paste your own Tianditu (browser-side) key at runtime.
+const KEY_PLACEHOLDER = "Please apply for your own key at the 天地图开放平台 and replace this placeholder";
+
+const CANDIDATES = [
+ {rank:1,lon:106.54791,lat:23.30265,elev:864,slope:13.1,aspect:179,T1:10.6,T7:24.6,relief:113,barrier:371,town:"德保",town_km:7.8,score:0.946},
+ {rank:2,lon:106.61465,lat:23.29141,elev:838,slope:13.0,aspect:182,T1:10.6,T7:24.8,relief:127,barrier:302,town:"德保",town_km:4.6,score:0.945},
+ {rank:3,lon:106.50726,lat:23.31334,elev:847,slope:7.9,aspect:171,T1:10.5,T7:24.6,relief:104,barrier:304,town:"德保",town_km:11.4,score:0.944},
+ {rank:4,lon:106.52213,lat:23.35682,elev:805,slope:12.3,aspect:183,T1:10.6,T7:24.9,relief:171,barrier:286,town:"德保",town_km:10.0,score:0.941},
+ {rank:5,lon:106.56071,lat:23.26785,elev:880,slope:12.9,aspect:185,T1:10.5,T7:24.5,relief:128,barrier:278,town:"德保",town_km:9.2,score:0.940},
+ {rank:6,lon:106.65361,lat:23.47631,elev:868,slope:14.1,aspect:191,T1:10.5,T7:24.6,relief:106,barrier:330,town:"坡洪镇",town_km:9.9,score:0.940},
+ {rank:7,lon:106.81006,lat:23.40577,elev:813,slope:6.6,aspect:174,T1:10.6,T7:24.8,relief:153,barrier:275,town:"坡洪镇",town_km:10.6,score:0.938},
+ {rank:8,lon:106.69109,lat:23.49054,elev:888,slope:9.2,aspect:184,T1:10.4,T7:24.5,relief:88,barrier:379,town:"坡洪镇",town_km:6.1,score:0.937},
+ {rank:9,lon:106.66443,lat:23.54284,elev:830,slope:5.0,aspect:180,T1:10.5,T7:24.7,relief:162,barrier:278,town:"坡洪镇",town_km:10.9,score:0.937},
+ {rank:10,lon:106.69294,lat:23.31253,elev:813,slope:3.9,aspect:187,T1:10.7,T7:24.9,relief:89,barrier:269,town:"德保",town_km:8.1,score:0.936},
+ {rank:11,lon:106.72934,lat:23.47332,elev:815,slope:11.3,aspect:178,T1:10.6,T7:24.8,relief:105,barrier:264,town:"坡洪镇",town_km:2.4,score:0.936},
+ {rank:12,lon:106.72978,lat:23.57409,elev:809,slope:14.2,aspect:182,T1:10.5,T7:24.9,relief:143,barrier:282,town:"坡洪镇",town_km:10.3,score:0.935},
+ {rank:13,lon:106.76730,lat:23.50107,elev:812,slope:6.1,aspect:186,T1:10.5,T7:24.9,relief:61,barrier:269,town:"坡洪镇",town_km:2.6,score:0.934},
+ {rank:14,lon:106.42303,lat:23.03263,elev:746,slope:4.1,aspect:177,T1:10.5,T7:24.6,relief:60,barrier:251,town:"靖西",town_km:11.2,score:0.933},
+ {rank:15,lon:106.47980,lat:23.08385,elev:762,slope:11.9,aspect:173,T1:10.5,T7:24.5,relief:77,barrier:238,town:"靖西",town_km:8.5,score:0.930}
+];
+const TOWNS = [
+ ["百色市区",106.6156,23.9023],["田阳",106.9167,23.7333],["田东",107.1333,23.6167],
+ ["平果",107.5833,23.3333],["靖西",106.4167,23.1333],["德保",106.6167,23.3333],
+ ["凌云",106.7500,24.3500],["乐业",106.5500,24.7833],["田林",106.2000,24.3000],
+ ["那坡",105.8333,23.1333],["坡洪镇",106.7500,23.4833],["渠洋镇",106.3000,23.2833]
+];
+// Exact Web-Mercator bounds of analysis/baise_hillshade.png
+const LOCAL = {lon0:106.22,lat0:22.88,lon1:107.02,lat1:23.76};
+const ANNO = {img:'cia',ter:'cta',vec:'cva'};
+
+const mapEl = document.getElementById('map');
+const tilesEl = document.getElementById('tiles');
+const localLayer = document.getElementById('localLayer');
+const localImg = document.getElementById('localImg');
+const overlay = document.getElementById('overlay');
+const markersEl = document.getElementById('markers');
+const statusEl = document.getElementById('status');
+const keyInput = document.getElementById('keyInput');
+const layerSel = document.getElementById('layerSel');
+const annoChk = document.getElementById('annoChk');
+const detailEl = document.getElementById('detail');
+
+let center = {lon:106.62, lat:23.34};
+let zoom = 11;
+let key = localStorage.getItem('tdt_key_baise') || '';
+let selected = null;
+let tileNodes = new Map();
+let failCount = 0;
+if(key){ keyInput.value = key; }
+
+const TS = 256;
+function lonToX(lon,z){ return (lon+180)/360*TS*Math.pow(2,z); }
+function latToY(lat,z){ const s=Math.sin(lat*Math.PI/180); return (0.5-Math.log((1+s)/(1-s))/(4*Math.PI))*TS*Math.pow(2,z); }
+function xToLon(x,z){ return x/(TS*Math.pow(2,z))*360-180; }
+function yToLat(y,z){ const n=Math.PI-2*Math.PI*y/(TS*Math.pow(2,z)); return 180/Math.PI*Math.atan(Math.sinh(n)); }
+function mpp(lat,z){ return 156543.03392*Math.cos(lat*Math.PI/180)/Math.pow(2,z); }
+function setStatus(msg,cls){ statusEl.textContent=msg; statusEl.className=cls||''; }
+function colorOf(rank){ return rank<=3?'#b91c1c':(rank<=8?'#d97706':'#eab308'); }
+
+function tdtUrl(sub,layer,z,x,y,k){
+  return `https://t${sub}.tianditu.gov.cn/${layer}_w/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=${layer}&STYLE=default&TILEMATRIXSET=w&FORMAT=tiles&TILEMATRIX=${z}&TILEROW=${y}&TILECOL=${x}&tk=${encodeURIComponent(k)}`;
+}
+
+function buildList(){
+  const box=document.getElementById('list');
+  box.innerHTML='';
+  CANDIDATES.forEach(c=>{
+    const d=document.createElement('div');
+    d.className='row'+(selected===c.rank?' active':'');
+    d.dataset.rank=c.rank;
+    d.innerHTML=`<div class="badge" style="background:${colorOf(c.rank)}">${c.rank}</div>
+      <div class="rowmain"><div class="rowtitle">${c.town}方向 · ${c.elev} m</div>
+      <div class="rowsub">1月 ${c.T1}℃ / 7月 ${c.T7}℃ · 坡度 ${c.slope}° · 距${c.town} ${c.town_km} km</div></div>
+      <div class="score">${c.score.toFixed(3)}</div>`;
+    d.onclick=()=>select(c.rank,true);
+    box.appendChild(d);
+  });
+}
+
+function showDetail(c){
+  const roadMin=Math.round(c.town_km*1.45/40*60);
+  const dirs=['北','东北','东','东南','南','西南','西','西北'];
+  const adir=dirs[Math.round(c.aspect/45)%8];
+  detailEl.style.display='block';
+  detailEl.innerHTML=`<h3>候选点 #${c.rank} <small>综合得分 ${c.score.toFixed(3)} · 距${c.town} ${c.town_km} km(直线)</small></h3>
+    <div class="kv">
+      <div><span>经纬度</span><span>${c.lon.toFixed(5)}, ${c.lat.toFixed(5)}</span></div>
+      <div><span>海拔</span><span>${c.elev} m</span></div>
+      <div><span>估 1 月均温</span><span>${c.T1} ℃</span></div>
+      <div><span>估 7 月均温</span><span>${c.T7} ℃</span></div>
+      <div><span>坡度 / 坡向</span><span>${c.slope}° / ${adir}</span></div>
+      <div><span>北向屏障</span><span>+${c.barrier} m</span></div>
+      <div><span>地形起伏</span><span>${c.relief} m</span></div>
+      <div><span>车程估算</span><span>≈ ${roadMin} 分钟</span></div>
+    </div>
+    <div class="detail-btns">
+      <button id="copyCoord">复制坐标</button>
+      <button id="poiBtn" class="primary">查周边医院 / 农贸市场</button>
+    </div>
+    <div id="poiBox"></div>`;
+  document.getElementById('copyCoord').onclick=()=>{
+    const txt=`${c.lon.toFixed(5)}, ${c.lat.toFixed(5)}`;
+    if(navigator.clipboard) navigator.clipboard.writeText(txt).then(()=>setStatus('已复制 '+txt,'ok'));
+    else setStatus(txt);
+  };
+  document.getElementById('poiBtn').onclick=()=>queryPoi(c);
+}
+
+function queryPoi(c){
+  if(!key){ setStatus('请先填入天地图 Key 再查周边 POI','err'); return; }
+  const box=document.getElementById('poiBox');
+  box.style.display='block'; box.innerHTML='<b>正在查询周边 15 km 内的医院与农贸市场…</b>';
+  const kws=['医院','农贸市场'];
+  Promise.all(kws.map(kw=>{
+    const postStr=JSON.stringify({keyWord:kw,level:12,queryType:1,count:10,start:0,lonlat:`${c.lon},${c.lat}`,radius:15000});
+    const url='https://api.tianditu.gov.cn/v2/search?'+new URLSearchParams({postStr,type:'query',tk:key});
+    return fetch(url).then(r=>r.json()).then(j=>({kw,j})).catch(e=>({kw,e}));
+  })).then(results=>{
+    let html='';
+    results.forEach(({kw,j,e})=>{
+      html+=`<b>${kw}</b>`;
+      if(e||!j||j.status!=='0'){ html+=`<div class="poi">查询失败：${e?e.message:(j?j.msg:'无响应')}（请检查 Key 类型与网络）</div>`; return; }
+      const pois=(j.pois||[]).slice(0,6);
+      if(!pois.length) html+='<div class="poi">15 km 内未返回结果</div>';
+      pois.forEach(p=>{
+        const dist=p.distance?` · ${p.distance} m`:'';
+        html+=`<div class="poi">${p.name}${dist}<br><span class="hint">${p.address||''}</span></div>`;
+      });
+    });
+    box.innerHTML=html;
+  });
+}
+
+function select(rank,pan){
+  selected=rank;
+  const c=CANDIDATES.find(x=>x.rank===rank);
+  showDetail(c);
+  document.querySelectorAll('.row').forEach(r=>r.classList.toggle('active',+r.dataset.rank===rank));
+  document.querySelectorAll('.marker').forEach(m=>m.classList.toggle('sel',+m.dataset.rank===rank));
+  if(pan){ center={lon:c.lon,lat:c.lat}; }
+  render();
+}
+
+function render(){
+  const W=mapEl.clientWidth,H=mapEl.clientHeight;
+  const cx=lonToX(center.lon,zoom), cy=latToY(center.lat,zoom);
+  const sx=(wx)=>wx-cx+W/2, sy=(wy)=>wy-cy+H/2;
+  const mode=layerSel.value;
+  localLayer.style.display=(mode==='local')?'block':'none';
+  tilesEl.style.display=(mode==='local')?'none':'block';
+
+  // local DEM basemap positioned in Web Mercator
+  const lx=sx(lonToX(LOCAL.lon0,zoom)), ly=sy(latToY(LOCAL.lat1,zoom));
+  const lw=lonToX(LOCAL.lon1,zoom)-lonToX(LOCAL.lon0,zoom);
+  const lh=latToY(LOCAL.lat0,zoom)-latToY(LOCAL.lat1,zoom);
+  localImg.style.left=lx+'px'; localImg.style.top=ly+'px';
+  localImg.style.width=lw+'px'; localImg.style.height=lh+'px';
+
+  // Tianditu tiles
+  let wanted=new Map();
+  if(mode!=='local' && key){
+    const x0=Math.floor((cx-W/2)/TS), x1=Math.floor((cx+W/2)/TS);
+    const y0=Math.floor((cy-H/2)/TS), y1=Math.floor((cy+H/2)/TS);
+    const layers=[mode];
+    if(annoChk.checked && ANNO[mode]) layers.push(ANNO[mode]);
+    for(const layer of layers){
+      for(let x=x0;x<=x1;x++) for(let y=y0;y<=y1;y++){
+        if(y<0||y>=Math.pow(2,zoom)) continue;
+        const k=`${zoom}/${layer}/${x}/${y}`;
+        wanted.set(k,{layer,x,y,z:zoom,sub:(x+y)%8});
+      }
+    }
+  }
+  for(const [k,node] of tileNodes){
+    if(!wanted.has(k)){ node.remove(); tileNodes.delete(k); }
+  }
+  for(const [k,spec] of wanted){
+    let img=tileNodes.get(k);
+    if(!img){
+      img=document.createElement('img');
+      img.dataset.key=k;
+      img.onerror=()=>{ failCount++; if(failCount>=3) setStatus('天地图瓦片加载失败：检查 Key 是否为「浏览器端」、防盗链或网络','err'); };
+      img.onload=()=>{ if(failCount<3) setStatus(`天地图 · ${layerSel.selectedOptions[0].text} · 已加载 ${tileNodes.size} 瓦片`,'ok'); };
+      img.src=tdtUrl(spec.sub,spec.layer,spec.z,spec.x,spec.y,key);
+      tilesEl.appendChild(img);
+      tileNodes.set(k,img);
+    }
+    img.style.left=(sx(spec.x*TS))+'px';
+    img.style.top=(sy(spec.y*TS))+'px';
+    img.style.width=TS+'px'; img.style.height=TS+'px';
+  }
+
+  // 30-min drive estimate ring around selected point
+  overlay.innerHTML='';
+  overlay.setAttribute('width',W); overlay.setAttribute('height',H);
+  if(selected){
+    const c=CANDIDATES.find(x=>x.rank===selected);
+    const px=sx(lonToX(c.lon,zoom)), py=sy(latToY(c.lat,zoom));
+    const r=13800/mpp(c.lat,zoom);
+    overlay.innerHTML=`<circle cx="${px}" cy="${py}" r="${r}" fill="rgba(185,28,28,.07)" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/>
+      <text x="${px}" y="${py+r+14}" text-anchor="middle" font-size="11" fill="#991b1b" style="paint-order:stroke;stroke:#fff;stroke-width:3px">约 30 分钟车程估算</text>`;
+  }
+
+  // town markers
+  markersEl.querySelectorAll('.town').forEach(n=>n.remove());
+  TOWNS.forEach(([name,lon,lat])=>{
+    const px=sx(lonToX(lon,zoom)), py=sy(latToY(lat,zoom));
+    if(px<-80||px>W+80||py<-30||py>H+30) return;
+    const d=document.createElement('div'); d.className='town';
+    d.style.left=px+'px'; d.style.top=py+'px'; d.textContent=name;
+    d.innerHTML='<i></i>'+name;
+    markersEl.appendChild(d);
+  });
+
+  // candidate markers
+  let nodes=markersEl.querySelectorAll('.marker');
+  if(nodes.length!==CANDIDATES.length){
+    markersEl.querySelectorAll('.marker').forEach(n=>n.remove());
+    CANDIDATES.forEach(c=>{
+      const m=document.createElement('div');
+      m.className='marker'; m.dataset.rank=c.rank;
+      m.style.background=colorOf(c.rank);
+      m.textContent=c.rank;
+      m.innerHTML=c.rank+`<span class="tag">#${c.rank} ${c.town} ${c.elev}m · ${c.T1}/${c.T7}℃</span>`;
+      m.onclick=(e)=>{e.stopPropagation();select(c.rank,false);};
+      markersEl.appendChild(m);
+    });
+    nodes=markersEl.querySelectorAll('.marker');
+  }
+  nodes.forEach(m=>{
+    const c=CANDIDATES.find(x=>x.rank===+m.dataset.rank);
+    m.style.left=sx(lonToX(c.lon,zoom))+'px';
+    m.style.top=sy(latToY(c.lat,zoom))+'px';
+    m.classList.toggle('sel',selected===c.rank);
+  });
+
+  // scale bar
+  const targetPx=110;
+  const meters=targetPx*mpp(center.lat,zoom);
+  const nice=[1000,2000,5000,10000,20000,50000,100000];
+  const m=nice.reduce((a,b)=>Math.abs(b-meters)<Math.abs(a-meters)?b:a);
+  const w=m/mpp(center.lat,zoom);
+  document.getElementById('scaleBar').innerHTML=`<div style="width:${w.toFixed(0)}px;border-bottom:2px solid #1f2937;border-left:2px solid #1f2937;border-right:2px solid #1f2937;height:5px"></div>${m>=1000?(m/1000)+' km':m+' m'}`;
+}
+
+function fitAll(){
+  const lons=CANDIDATES.map(c=>c.lon), lats=CANDIDATES.map(c=>c.lat);
+  const lon0=Math.min(...lons), lon1=Math.max(...lons), lat0=Math.min(...lats), lat1=Math.max(...lats);
+  const W=mapEl.clientWidth-60,H=mapEl.clientHeight-60;
+  let z=8;
+  for(let t=8;t<=15;t++){
+    const dx=lonToX(lon1,t)-lonToX(lon0,t), dy=latToY(lat0,t)-latToY(lat1,t);
+    if(dx<=W&&dy<=H) z=t;
+  }
+  zoom=z;
+  center={lon:(lon0+lon1)/2,lat:(lat0+lat1)/2};
+  render();
+}
+
+function applyKey(){
+  key=keyInput.value.trim();
+  if(!key||key===KEY_PLACEHOLDER){ setStatus('请输入有效的天地图浏览器端 Key','err'); return; }
+  localStorage.setItem('tdt_key_baise',key);
+  failCount=0;
+  tileNodes.forEach(n=>n.remove()); tileNodes.clear();
+  if(layerSel.value==='local') layerSel.value='img';
+  setStatus('已应用 Key，正在加载天地图…');
+  render();
+}
+document.getElementById('applyKey').onclick=applyKey;
+keyInput.addEventListener('keydown',e=>{if(e.key==='Enter')applyKey();});
+layerSel.onchange=()=>{
+  failCount=0; tileNodes.forEach(n=>n.remove()); tileNodes.clear();
+  setStatus(layerSel.value==='local'?'本地 DEM 地形 · 填入 Key 后可切换天地图影像':'正在加载天地图…');
+  render();
+};
+annoChk.onchange=()=>{tileNodes.forEach(n=>n.remove());tileNodes.clear();render();};
+document.getElementById('fitBtn').onclick=fitAll;
+document.getElementById('zin').onclick=()=>{zoom=Math.min(16,zoom+1);render();};
+document.getElementById('zout').onclick=()=>{zoom=Math.max(8,zoom-1);render();};
+
+// drag pan
+let dragging=false,lastX=0,lastY=0;
+mapEl.addEventListener('pointerdown',e=>{
+  if(e.target.closest('.marker')||e.target.closest('.town')||e.target.closest('.float'))return;
+  dragging=true; lastX=e.clientX; lastY=e.clientY; mapEl.classList.add('dragging');
+  mapEl.setPointerCapture(e.pointerId);
+});
+mapEl.addEventListener('pointermove',e=>{
+  if(!dragging)return;
+  const cx=lonToX(center.lon,zoom)-(e.clientX-lastX);
+  const cy=latToY(center.lat,zoom)-(e.clientY-lastY);
+  center={lon:xToLon(cx,zoom),lat:Math.max(-85,Math.min(85,yToLat(cy,zoom)))};
+  lastX=e.clientX; lastY=e.clientY; render();
+});
+mapEl.addEventListener('pointerup',e=>{dragging=false;mapEl.classList.remove('dragging');});
+function zoomAt(nz,mx,my){
+  const W=mapEl.clientWidth,H=mapEl.clientHeight;
+  const wx=lonToX(center.lon,zoom)+mx-W/2;
+  const wy=latToY(center.lat,zoom)+my-H/2;
+  zoom=nz;
+  center={lon:xToLon(wx-mx+W/2,zoom),lat:yToLat(wy-my+H/2,zoom)};
+  render();
+}
+mapEl.addEventListener('wheel',e=>{
+  e.preventDefault();
+  const rect=mapEl.getBoundingClientRect();
+  const nz=Math.max(8,Math.min(16,zoom+(e.deltaY<0?1:-1)));
+  if(nz===zoom)return;
+  zoomAt(nz,e.clientX-rect.left,e.clientY-rect.top);
+},{passive:false});
+mapEl.addEventListener('dblclick',e=>{
+  const rect=mapEl.getBoundingClientRect();
+  zoomAt(Math.min(16,zoom+1),e.clientX-rect.left,e.clientY-rect.top);
+});
+window.addEventListener('resize',render);
+
+buildList();
+fitAll();
+select(1,false);
+</script>
+</body>
+</html>
